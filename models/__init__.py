@@ -1,4 +1,3 @@
-from .equipment import Equipment
-from .failure import Failure
-from .order import Order
-
+from .equipment import Equipment, EquipmentStatus
+from .failure import Failure, FailureCriticality
+from .order import Order, MaintenanceStatus, MaintenancePriority
