@@ -13,6 +13,10 @@ class EquipmentRepository:
         return Equipment.query.get(equipment_id)
     
     @staticmethod
+    def get_by_code(equipment_code):
+        return Equipment.query.filter_by(code=equipment_code).first()
+    
+    @staticmethod
     def create(data):
         equipment = Equipment(**data)
         try:
