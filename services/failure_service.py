@@ -1,5 +1,5 @@
 from repositories import FailureRepository
-from models import EquipmentStatus
+from models import EquipmentStatus, FailureCriticality
 from repositories import EquipmentRepository
 
 class FailureService:
@@ -11,6 +11,8 @@ class FailureService:
             raise ValueError("Equipment does not exist")
         if equipment.status != EquipmentStatus.ACTIVE:
             raise ValueError("Equipment is not active")
+        if 'criticality' in data:
+            data['criticality'] = FailureCriticality(data['criticality'])
         
         return FailureRepository.create(data)
     

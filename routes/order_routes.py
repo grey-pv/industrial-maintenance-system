@@ -1,4 +1,3 @@
-# routes/order_routes.py
 from flask import Blueprint, jsonify, request
 from services import OrderService
 from datetime import datetime
@@ -13,7 +12,10 @@ def open_order():
         return jsonify({"id": str(order.id), "status": order.status.value, "opened_at": order.opened_at.isoformat()}), 201
     except ValueError as e:
         return jsonify({"error": str(e)}), 422
-    except Exception:
+    except Exception as e:
+        print(f"ERRO: {e}")
+        import traceback
+        traceback.print_exc()
         return jsonify({"error": "Internal server error"}), 500
 
 @bp.route('/orders', methods=['GET'])

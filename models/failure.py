@@ -16,5 +16,5 @@ class Failure(db.Model):
     equipment_id = db.Column(db.UUID(as_uuid=True), db.ForeignKey('equipment.id'), nullable=False)
     occurred_at = db.Column(db.DateTime, nullable=False)
     description = db.Column(db.String(100), nullable=False)
-    criticality = db.Column(db.Enum(FailureCriticality), nullable=False, default=FailureCriticality.LOW)
+    criticality = db.Column(db.Enum(FailureCriticality, native_enum=False), nullable=False, default=FailureCriticality.LOW)
     failure_type = db.Column(db.String(100), nullable=False)    

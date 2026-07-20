@@ -1,4 +1,3 @@
-# routes/failure_routes.py
 from flask import Blueprint, jsonify, request
 from services import FailureService
 

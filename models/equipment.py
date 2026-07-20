@@ -20,4 +20,4 @@ class Equipment(db.Model):
     model = db.Column(db.String(100), nullable=True)
     sector = db.Column(db.String(100), nullable=False)
     installed_at = db.Column(db.DateTime, nullable=False)
-    status = db.Column(db.Enum(EquipmentStatus), nullable=False, default=EquipmentStatus.ACTIVE)
+    status = db.Column(db.Enum(EquipmentStatus, native_enum=False), nullable=False, default=EquipmentStatus.ACTIVE)

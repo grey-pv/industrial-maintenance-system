@@ -1,5 +1,5 @@
 from repositories import EquipmentRepository, OrderRepository
-from models import EquipmentStatus, MaintenanceStatus 
+from models import EquipmentStatus, MaintenanceStatus, MaintenancePriority 
 from datetime import datetime
 
 
@@ -20,6 +20,7 @@ class OrderService:
     
     @staticmethod
     def open_order(data):
+        print(f"DATA ANTES: {data}")
         equipment = EquipmentRepository.get_by_id(data['equipment_id'])
         failure = OrderRepository.get_active_by_failure(data['failure_id'])
         
@@ -29,7 +30,10 @@ class OrderService:
             raise ValueError("Equipment is not active")
         if failure:
             raise ValueError("Order already exists")
+        if 'priority' in data:
+            data['priority'] = MaintenancePriority(data['priority'])
         
+        data['status'] = MaintenanceStatus.OPEN
         data['opened_at'] = datetime.utcnow()
         
         return OrderRepository.create(data)

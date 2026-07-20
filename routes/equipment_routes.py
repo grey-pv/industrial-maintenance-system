@@ -11,8 +11,12 @@ def create_equipment():
         return jsonify({"id": str(equipment.id), "name": equipment.name}), 201
     except ValueError as e:
         return jsonify({"error": str(e)}), 422
-    except Exception:
+    except Exception as e:
+        print(f"ERRO: {e}")
+        import traceback
+        traceback.print_exc()
         return jsonify({"error": "Internal server error"}), 500
+
 
 
 @bp.route('/equipment', methods=['GET'])
