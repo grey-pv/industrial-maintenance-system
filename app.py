@@ -2,7 +2,7 @@ from flask import Flask
 from extensions import db
 from dotenv import load_dotenv
 import os
-from routes import equipment_bp, failure_bp, order_bp
+from routes import equipment_bp, failure_bp, order_bp, indicator_bp
 
 
 load_dotenv()
@@ -14,6 +14,8 @@ db.init_app(app)
 app.register_blueprint(equipment_bp)
 app.register_blueprint(failure_bp)
 app.register_blueprint(order_bp)
+app.register_blueprint(indicator_bp)
+
 
 if __name__ == '__main__':
     with app.app_context():
