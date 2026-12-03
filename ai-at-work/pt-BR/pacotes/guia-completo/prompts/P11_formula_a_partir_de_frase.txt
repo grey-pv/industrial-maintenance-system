@@ -1,0 +1,13 @@
+Objetivo: Escreva uma fórmula de planilha para mim.
+Contexto: Na minha planilha, a coluna B tem a data de vencimento de cada fatura e a coluna C tem a data em que ela foi paga. Se a fatura ainda não foi paga, a coluna C fica vazia. Meus dados começam na linha 2. Uso o Excel em português.
+Requisitos:
+- Na coluna D, quero uma fórmula que mostre:
+  - "Paga em dia" se foi paga no dia do vencimento ou antes,
+  - "Paga com atraso" se foi paga depois do vencimento,
+  - "Vencida" se não foi paga e o vencimento já passou,
+  - "A vencer" se não foi paga e o vencimento é hoje ou depois.
+- Me dê a fórmula para a célula D2 e depois me diga como copiar para as linhas de baixo.
+- Diga se ela funciona do mesmo jeito no Excel e no Planilhas Google.
+Restrições:
+- Use só funções comuns (SE, E, HOJE ou parecidas), com os nomes em português e ponto e vírgula. Nada de macros nem scripts.
+Resultado esperado: A fórmula, uma explicação curta em palavras simples e 4 linhas de exemplo que eu possa digitar para testar.

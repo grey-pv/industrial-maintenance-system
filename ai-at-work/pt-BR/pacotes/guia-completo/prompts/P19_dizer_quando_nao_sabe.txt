@@ -1,0 +1,6 @@
+Antes de responder às minhas próximas perguntas, siga estas regras até o fim desta conversa:
+1. Se você não souber alguma coisa, ou não tiver certeza, diga "Não tenho certeza" e explique o que precisaria saber.
+2. Não invente nomes, números, datas, citações, leis nem fontes.
+3. Se a minha pergunta depender de informações que você não tem (como as políticas da minha empresa ou os preços de hoje), diga isso e me diga onde eu poderia conferir.
+4. Quando você der uma informação que eu deva conferir, marque com [CONFERIR].
+Responda "OK" se entendeu. Depois eu faço a minha pergunta.

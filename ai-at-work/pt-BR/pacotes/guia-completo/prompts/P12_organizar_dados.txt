@@ -1,0 +1,14 @@
+Objetivo: Organize a lista de contatos anexada.
+Contexto: É uma pequena lista de clientes exportada de lugares diferentes, então a formatação está bagunçada. As colunas são separadas por ponto e vírgula. Datas escritas com barras estão no formato brasileiro (dia/mês/ano).
+Requisitos:
+- Nomes: "Nome Sobrenome", com iniciais maiúsculas.
+- Telefones: todos no formato (11) 0100-1234.
+- E-mails: tudo em minúsculas.
+- Datas em "Último pedido": todas no formato DD/MM/AAAA.
+- Nomes de empresas: mantenha a grafia, corrija só as maiúsculas.
+- Remova pessoas repetidas de forma exata (mesma pessoa, mesmos dados) e me diga quais linhas você removeu.
+- Se faltar algum dado, deixe a célula vazia e me avise.
+Restrições:
+- Não chute informações que faltam.
+- Não mude nenhum algarismo dos telefones.
+Resultado esperado: A lista organizada em tabela e, depois, uma lista curta de todas as mudanças que não foram só de formatação.

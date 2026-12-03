@@ -1,0 +1,20 @@
+DADOS DA FATURA EM ATRASO
+
+Cliente: Belo & Ruiz Paisagismo
+Contato: Marcos Belo (marcos@beloruiz.example.com)
+Cliente desde: 2019. Sempre pagou em dia.
+
+Fatura: GB-2291
+Serviço: 2.000 panfletos e 1.000 cartões de visita
+Valor: R$ 3.480,00
+Emissão: 15/10/2026
+Vencimento: 30/10/2026
+
+Primeiro lembrete: enviado por e-mail em 03/11/2026. Sem resposta até hoje.
+
+Formas de pagamento que aceitamos:
+- Pix (chave: financeiro@graficabeirario.example.com)
+- Boleto (podemos enviar a segunda via)
+- Transferência bancária
+
+Quem assina: Sérgio Teixeira, Financeiro - Gráfica Beira-Rio

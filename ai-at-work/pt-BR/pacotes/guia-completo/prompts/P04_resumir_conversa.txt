@@ -1,0 +1,11 @@
+Objetivo: Resuma a conversa longa por e-mail que anexei.
+Contexto: Eu estava fora e preciso me atualizar rápido antes de uma ligação.
+Requisitos:
+- Comece com um resumo de 2 frases sobre a situação atual.
+- Depois, liste as decisões que foram tomadas, com quem tomou cada uma.
+- Depois, liste o que continua pendente (ainda não feito ou ainda sem resposta), com nomes e datas.
+- Use só o que está na conversa.
+Restrições:
+- Se duas mensagens se contradisserem, mostre a mais recente e mencione a mudança.
+- Não dê conselhos.
+Resultado esperado: Três seções curtas com os títulos: "Situação atual", "Decisões", "Pendências".

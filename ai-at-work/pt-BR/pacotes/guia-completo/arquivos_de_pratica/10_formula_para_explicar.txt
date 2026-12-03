@@ -1,0 +1,13 @@
+PLANILHA DE PEDIDOS - FÓRMULA DE DESCONTO
+
+O que tem em cada coluna:
+- Coluna A: nome do cliente
+- Coluna B: tipo de cliente ("Recorrente" ou "Novo")
+- Coluna C: total do pedido em reais, antes do desconto
+- Coluna D: valor a cobrar, já com desconto (é aqui que está a fórmula)
+
+Fórmula que está na célula D2 (e foi copiada para as linhas de baixo):
+
+=SE(E(B2="Recorrente";C2>=500);C2*0,9;SE(C2>=1000;C2*0,95;C2))
+
+Quem escreveu a fórmula já saiu da empresa. Ninguém sabe explicar direito como ela decide o desconto.

@@ -1,0 +1,11 @@
+Objetivo: Transforme minhas anotações num rascunho curto de relatório.
+Contexto: As anotações (anexadas) são sobre um teste de 4 semanas com um novo fornecedor de papel. O relatório é para a dona da nossa gráfica.
+Requisitos:
+- Seções: Objetivo, O que testamos, Resultados, Dúvidas em aberto, Recomendação.
+- Em "Recomendação", use só o que minhas anotações dizem que a equipe recomenda.
+- Mantenha todos os números exatamente como estão nas anotações. Mostre qualquer conta que você fizer.
+- Cerca de uma página.
+Restrições:
+- Não acrescente fatos, preços nem opiniões que não estejam nas anotações.
+- Marque com [CONFERIR] tudo sobre o que você tiver dúvida.
+Resultado esperado: O rascunho do relatório, com títulos.

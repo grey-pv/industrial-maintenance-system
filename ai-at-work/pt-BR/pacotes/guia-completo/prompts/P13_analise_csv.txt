@@ -1,0 +1,13 @@
+Objetivo: Faça uma análise simples do arquivo de vendas anexado.
+Contexto: O arquivo CSV lista nossos pedidos de julho a setembro. Cada linha é um pedido. As colunas são separadas por ponto e vírgula. A coluna valor_pedido_reais é o valor do pedido em reais, com vírgula decimal.
+Requisitos:
+- Número total de pedidos e valor total das vendas.
+- Vendas totais por mês (julho, agosto, setembro).
+- Vendas totais e número de pedidos por tipo_cliente (Recorrente e Novo).
+- Os 3 produtos que mais venderam em valor.
+- Depois, 3 observações curtas em palavras simples, baseadas só nesses números.
+- Mostre os totais em tabelas.
+Restrições:
+- Não tente adivinhar motivos (por exemplo, por que um mês vendeu mais).
+- Se não conseguir ler o arquivo, diga isso em vez de inventar números.
+Resultado esperado: As tabelas, depois as 3 observações e, por último, uma linha explicando como eu confiro o total geral na minha planilha.

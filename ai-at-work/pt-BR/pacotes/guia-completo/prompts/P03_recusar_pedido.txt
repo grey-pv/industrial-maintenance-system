@@ -1,0 +1,11 @@
+Objetivo: Me ajude a dizer não ao pedido de um cliente, com gentileza.
+Contexto: O e-mail do cliente e as minhas anotações estão no arquivo anexado. Não consigo fazer o serviço, mas quero manter esse cliente.
+Requisitos:
+- Diga não com clareza nas duas primeiras frases, com o motivo real.
+- Indique a outra gráfica das minhas anotações, sem prometer nada em nome dela.
+- Diga com quanta antecedência precisamos ser avisados da próxima vez.
+- No máximo 130 palavras.
+Restrições:
+- Não peça desculpas mais de uma vez.
+- Não invente detalhes sobre a outra gráfica.
+Resultado esperado: Só o texto do e-mail.

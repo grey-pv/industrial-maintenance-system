@@ -1,0 +1,11 @@
+Objetivo: Escreva um segundo lembrete, educado, sobre uma fatura vencida.
+Contexto: As informações estão no arquivo anexado. É um cliente bom e antigo, e quero manter a relação.
+Requisitos:
+- Mencione o número da fatura, o valor e a data de vencimento original.
+- Diga como ele pode pagar.
+- Peça que ele responda se houver algum problema com a fatura.
+- Cordial, mas claro. No máximo 140 palavras.
+Restrições:
+- Sem ameaças, sem multa ou juros, sem linguagem jurídica.
+- Não chute nenhuma informação que não esteja no arquivo.
+Resultado esperado: Só a linha de assunto e o texto do e-mail.

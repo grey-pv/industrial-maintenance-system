@@ -1,0 +1,11 @@
+Objetivo: Transforme minhas anotações soltas de reunião numa ata organizada.
+Contexto: As anotações anexadas são de uma reunião de equipe da nossa gráfica.
+Requisitos:
+- Cabeçalho: nome da reunião, data, horário, local, quem participou, quem faltou.
+- Uma seção curta por assunto: o que foi discutido, o que foi decidido.
+- Termine com uma tabela de itens de ação: Ação, Responsável, Prazo.
+- Copie nomes e datas exatamente.
+Restrições:
+- Não acrescente nada que não esteja nas anotações.
+- Se algo não foi decidido, escreva "não decidido". Se uma ação não tem prazo, escreva "não informado".
+Resultado esperado: A ata, pronta para mandar por e-mail para a equipe.

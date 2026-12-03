@@ -1,0 +1,10 @@
+Objetivo: Resuma o relatório trimestral anexado para uma leitora com pouco tempo.
+Contexto: A leitora é a dona da empresa. Ela tem cinco minutos.
+Requisitos:
+- Comece com uma frase: a conclusão mais importante.
+- Depois, 5 tópicos com os fatos principais. Mantenha os números exatamente como estão escritos.
+- Termine com uma linha dizendo qual número o relatório manda acompanhar no próximo trimestre.
+Restrições:
+- Use só informações do relatório. Nenhum conselho seu.
+- No máximo 200 palavras no total.
+Resultado esperado: Só o resumo.

@@ -1,0 +1,10 @@
+Objetivo: Transforme minhas anotações bagunçadas numa tabela de comparação organizada.
+Contexto: As anotações anexadas são de ligações com quatro empresas de limpeza de escritório. Preciso comparar os orçamentos.
+Requisitos:
+- Uma linha por empresa.
+- Colunas: Empresa, Preço por mês, Visitas por semana, Duração do contrato, Material incluso?, Data de início, Extras.
+- Copie os números exatamente como estão nas anotações.
+- Se faltar alguma informação nas anotações, escreva "não informado".
+Restrições:
+- Não faça nenhuma conta e não recomende nenhuma empresa.
+Resultado esperado: Só a tabela. Depois, uma linha dizendo o que nas anotações você não teve certeza de como ler.

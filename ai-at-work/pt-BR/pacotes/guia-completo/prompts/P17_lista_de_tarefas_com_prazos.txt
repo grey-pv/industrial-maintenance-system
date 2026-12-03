@@ -1,0 +1,10 @@
+Objetivo: Faça uma lista de tarefas com prazos a partir das anotações de reunião anexadas.
+Contexto: Quero um checklist simples para deixar na minha mesa.
+Requisitos:
+- Só tarefas que alguém aceitou fazer.
+- Ordene pelo prazo, do mais próximo para o mais distante. Tarefas sem prazo vão para o fim.
+- Escreva cada linha assim: [ ] Prazo - Responsável - Tarefa
+- Use as datas como estão escritas nas anotações.
+Restrições:
+- Não invente prazos. Escreva "sem data" se nenhum prazo foi dado.
+Resultado esperado: Só o checklist.

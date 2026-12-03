@@ -1,0 +1,12 @@
+Objetivo: Me ajude a escrever uma resposta educada e calma para uma cliente chateada.
+Contexto: Trabalho numa pequena loja de utilidades domésticas. O e-mail da cliente e as anotações da minha gerente estão anexados. O pedido chegou atrasado e uma das tigelas veio trincada. O atraso foi culpa nossa: não avisamos a cliente.
+Requisitos:
+- Agradeça à cliente e peça desculpas uma vez, de forma clara.
+- Ofereça a troca gratuita da tigela e diga quando ela será enviada.
+- Mencione o crédito na loja como opção.
+- Use apenas as informações dos arquivos anexados.
+Restrições:
+- Não prometa reembolso.
+- Não ponha a culpa no fornecedor nem na transportadora.
+- No máximo 170 palavras. Sem pontos de exclamação.
+Resultado esperado: Uma linha de assunto e o texto do e-mail, pronto para colar. Depois do e-mail, liste as informações sobre as quais você ficou em dúvida.

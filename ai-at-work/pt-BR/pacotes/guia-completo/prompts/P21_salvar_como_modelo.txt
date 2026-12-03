@@ -1,0 +1,7 @@
+Esta conversa funcionou bem. Me ajude a transformá-la num prompt reutilizável, que eu possa guardar e usar de novo.
+Requisitos:
+- Use as 5 partes: Objetivo, Contexto, Requisitos, Restrições, Resultado esperado.
+- Troque os detalhes que vão mudar da próxima vez por lacunas claras entre colchetes, como [NOME DO CLIENTE] ou [PRAZO].
+- Mantenha as regras que fizeram a resposta ficar boa.
+- Dê um título curto, para eu encontrar depois.
+Resultado esperado: O título e, depois, o modelo num único bloco que eu possa copiar.

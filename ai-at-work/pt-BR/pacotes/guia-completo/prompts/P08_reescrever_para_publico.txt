@@ -1,0 +1,11 @@
+Objetivo: Reescreva parte do relatório anexado para outro público.
+Contexto: O relatório foi escrito para a dona e a equipe. Quero compartilhar com nossos clientes a seção "Do que os clientes não gostaram" e as melhorias que planejamos, num texto curto para o nosso informativo.
+Requisitos:
+- Simpático, honesto e curto: cerca de 150 palavras.
+- Diga o que ouvimos e o que estamos mudando.
+- Escreva para clientes, não para a equipe.
+Restrições:
+- Não inclua números internos (custos, quantidade de reimpressões, quantidade de ligações).
+- Não inclua nomes de funcionários.
+- Não prometa datas que não estão no relatório. Pode dizer "em breve" ou "ainda este ano".
+Resultado esperado: Um título e o texto para o informativo.

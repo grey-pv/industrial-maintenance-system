@@ -1,0 +1,9 @@
+Objetivo: Escreva uma resposta para o e-mail da cliente que anexei.
+Contexto: Trabalho numa gráfica. A cliente fez duas perguntas. As minhas informações estão no segundo arquivo anexado.
+Requisitos:
+- Responda às duas perguntas de forma direta, na mesma ordem em que ela perguntou.
+- Inclua a data limite para ela aprovar a prova e os dois preços.
+- Simpática e profissional. No máximo 150 palavras.
+Restrições:
+- Use apenas as informações do meu arquivo. Não invente nomes de papel, preços nem datas.
+Resultado esperado: O texto do e-mail com uma linha de assunto, pronto para colar.

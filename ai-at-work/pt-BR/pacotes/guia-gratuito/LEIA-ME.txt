@@ -1,0 +1,16 @@
+AI at Work: Primeiros passos - Edição em português
+Arquivos de prática
+
+arquivos_de_pratica/
+  1_email_cliente.txt e 1_anotacoes_gerente.txt ...... Tarefa 1
+  2_comunicado_trabalho_hibrido.txt ................... Tarefa 2
+  3_anotacoes_fornecedores.txt ........................ Tarefa 3
+
+prompts/
+  Os prompts F01, F02 e F03 do guia, para copiar sem erro.
+  Abra o arquivo, aperte Ctrl+A para selecionar tudo e Ctrl+C para copiar.
+
+Todos os nomes, empresas e números destes arquivos são inventados.
+
+Este guia e estes arquivos podem ser compartilhados de graça, sem alterações e por inteiro.
+Dúvidas: greyworks.support@gmail.com

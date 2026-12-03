@@ -1,0 +1,11 @@
+Objetivo: Transforme a nota fiscal em PDF anexada numa tabela que eu possa conferir e colar numa planilha.
+Contexto: É a nota fiscal de um fornecedor. Preciso lançar na nossa contabilidade, então cada número precisa estar exato.
+Requisitos:
+- Primeiro, uma tabela de cabeçalho com: Fornecedor, CNPJ, Número da nota, Data de emissão, Vencimento.
+- Depois, uma tabela de itens com: Código, Descrição, Quantidade, Valor unitário, Valor total.
+- Depois, uma tabela de totais com todas as linhas que aparecem abaixo dos itens (subtotal, desconto, frete, total), exatamente como impressas.
+- Copie todos os números exatamente como estão impressos. Não arredonde.
+- Depois, confira as contas: quantidade x valor unitário dá o valor total de cada linha, e os totais fecham? Mostre a conferência.
+Restrições:
+- Se alguma parte do PDF estiver ilegível, diga qual. Não chute.
+Resultado esperado: As três tabelas, depois a conferência das contas e, por último, uma lista de tudo o que não bateu.

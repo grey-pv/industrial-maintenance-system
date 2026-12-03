@@ -1,0 +1,13 @@
+Objetivo: Me explique uma fórmula de planilha em palavras simples.
+Contexto: A fórmula e o significado de cada coluna estão no arquivo anexado. Não fui eu que escrevi a fórmula e não entendo muito de planilhas.
+Requisitos:
+- Primeiro, explique o que a fórmula faz em 2 ou 3 frases simples.
+- Depois, explique passo a passo.
+- Depois, mostre o que a fórmula devolve nestes 3 exemplos, mostrando a conta:
+  1) Tipo de cliente "Recorrente", total do pedido 600
+  2) Tipo de cliente "Novo", total do pedido 1.200
+  3) Tipo de cliente "Recorrente", total do pedido 1.500
+- Diga se ela funciona do mesmo jeito no Excel e no Planilhas Google.
+Restrições:
+- Nada de termos técnicos. Se precisar usar algum, explique.
+Resultado esperado: A explicação com os três exemplos resolvidos.

@@ -1,0 +1,52 @@
+/* ==========================================================================
+   AI at Work · Edição em português (pt-BR)
+   PALETA: único lugar onde as cores são definidas.
+   Cada token mostra o valor da edição em inglês (EN) ao lado.
+   Regra usada: mesma matiz, saturação reduzida (acentos ~45–50%,
+   tons claros ~65–75%) para puxar a identidade para o cinza.
+   ========================================================================== */
+:root {
+  /* Marca: azul-ardósia (EN: azul-marinho) */
+  --primary:          #2F3D4F;  /* EN #1F3A5F  títulos, cabeçalhos de tabela, bordas */
+  --primary-deep:     #1F2935;  /* EN #142840  títulos de capítulo, faixa escura */
+  --primary-darkest:  #18212C;  /* EN #0F2035  fundo da capa (guia completo) */
+  --primary-mid:      #344559;  /* EN #22446B  número grande sobre fundo escuro */
+
+  /* Destaque: ocre acinzentado (EN: âmbar) */
+  --accent:           #C29C63;  /* EN #E8A33D  barras, selos, detalhes */
+  --accent-text:      #6B4D1F;  /* EN #8A5300  rótulos “Tarefa”, “Erro comum” */
+  --accent-tint:      #F2EEE8;  /* EN #FCF1DE  fundo de “Erro comum” e alertas */
+
+  /* Confirmação (caixa “Confira”) */
+  --ok:               #3B5C48;  /* EN #2D6A45 */
+  --ok-tint:          #EBEEEC;  /* EN #E7F2EA */
+
+  /* Caixa “Experimente” */
+  --info-tint:        #EDEFF2;  /* EN #E9EFF6 */
+  --info-tint-2:      #F0F1F3;  /* EN #EEF1F5 */
+
+  /* Neutros de fundo e divisores (EN: creme/bege) */
+  --paper:            #F4F3F1;  /* EN #F7F4EE  capa do guia gratuito, faixa de capítulo */
+  --paper-2:          #F8F7F6;  /* EN #FAF8F4  linhas alternadas, notas */
+  --line:             #DEDCD9;  /* EN #E4DED3  divisores, bordas de tabela */
+  --ghost:            #E4E3E0;  /* EN #ECE5D8  número grande do capítulo, círculo da capa */
+  --line-2:           #D2D0CC;  /* EN #D9D2C5 */
+  --line-3:           #B1AFAB;  /* EN #B9B1A3 */
+
+  /* Texto (já eram neutros; mantidos) */
+  --ink:              #1C1F24;  /* EN #1C1F24  texto corrido */
+  --ink-2:            #23272E;  /* EN #23272E  texto de interface */
+  --ink-3:            #2B3138;  /* EN #2B3138  linha fina do capítulo */
+  --mono:             #121820;  /* EN #121820  prompts */
+  --muted:            #4C4F55;  /* EN #4A4F57  legendas, rodapé */
+  --muted-2:          #6D7178;  /* EN #6B717A  texto pequeno em ilustração */
+
+  /* Cinzas frios das ilustrações */
+  --cool-1:           #A1A8AF;  /* EN #9AA7B6 */
+  --cool-2:           #C1C8D0;  /* EN #B9C7D8 */
+  --cool-3:           #CDD2D6;  /* EN #C9D1DB */
+  --on-dark:          #EBEDF0;  /* EN #E8EDF3  texto sobre fundo escuro */
+
+  --pdf-red:          #8D2336;  /* EN #B00020  etiqueta “PDF” na ilustração */
+  --white:            #FFFFFF;
+}

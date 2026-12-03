@@ -1,0 +1,14 @@
+Objetivo: Crie a pauta de uma reunião de equipe de 45 minutos.
+Contexto: Gráfica pequena, 5 funcionários. Reunião na quinta-feira, 19/11, das 8h30 às 9h15. Assuntos:
+- Resultado dos novos e-mails de "pedido pronto" (primeira semana)
+- Escala de fim de ano e quem cobre os sábados de dezembro
+- Catálogo do Folha Verde: o que aprendemos
+- Checklist de provas: está funcionando?
+- Assuntos gerais
+Requisitos:
+- Dê a cada assunto um horário, somando exatamente 45 minutos.
+- Para cada assunto, coloque o objetivo (decidir, informar ou discutir) e uma pergunta a ser respondida.
+- Deixe a coluna "Responsável" em branco para eu preencher.
+Restrições:
+- Não acrescente assuntos.
+Resultado esperado: Uma tabela com as colunas Horário, Assunto, Objetivo, Pergunta a responder, Responsável. Depois, uma frase curta para mandar junto com o convite.

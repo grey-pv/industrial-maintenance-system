@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>AI at Work: Primeiros passos</title>
+<meta name="author" content="[AUTOR: nome do autor]">
+<meta name="description" content="Material educativo">
+<meta name="keywords" content="IA, inteligência artificial, escritório, prompt, guia gratuito, edição em português">
+<meta name="generator" content="AI at Work build (WeasyPrint) · edição pt-BR">
+<meta name="dcterms.created" content="2026-12-03">
+</head>
+<body class="book-fs" data-book="AI at Work: Primeiros passos">
+
+<!-- ================= CAPA ================= -->
+<div class="cover">
+  <div class="circle"></div>
+  <svg class="art" viewBox="0 0 612 792" width="612pt" height="792pt">
+    <g fill="var(--cool-1)">
+      <circle cx="69" cy="301" r="1.6"/><circle cx="89" cy="301" r="1.6"/><circle cx="109" cy="301" r="1.6"/><circle cx="129" cy="301" r="1.6"/><circle cx="149" cy="301" r="1.6"/>
+      <circle cx="69" cy="321" r="1.6"/><circle cx="89" cy="321" r="1.6"/><circle cx="109" cy="321" r="1.6"/><circle cx="129" cy="321" r="1.6"/><circle cx="149" cy="321" r="1.6"/>
+      <circle cx="69" cy="341" r="1.6"/><circle cx="89" cy="341" r="1.6"/><circle cx="109" cy="341" r="1.6"/><circle cx="129" cy="341" r="1.6"/><circle cx="149" cy="341" r="1.6"/>
+    </g>
+    <path d="M318 113h199a14 14 0 0 1 14 14v90a14 14 0 0 1-14 14H372l-35 35 7-35h-26a14 14 0 0 1-14-14v-90a14 14 0 0 1 14-14z" fill="var(--primary)"/>
+    <rect x="328" y="143" width="148" height="10" rx="5" fill="var(--on-dark)"/>
+    <rect x="328" y="167" width="177" height="10" rx="5" fill="var(--cool-1)"/>
+    <rect x="328" y="191" width="110" height="10" rx="5" fill="var(--cool-1)"/>
+    <path d="M393 264h161a14 14 0 0 1 14 14v68a14 14 0 0 1-14 14h-28l15 30-38-30H393a14 14 0 0 1-14-14v-68a14 14 0 0 1 14-14z" fill="var(--white)" stroke="var(--primary)" stroke-width="2.6" stroke-linejoin="round"/>
+    <circle cx="421" cy="312" r="19" fill="var(--accent)"/>
+    <path d="M411 312.5l7 7 13-14" fill="none" stroke="var(--primary-deep)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="453" y="298" width="92" height="9" rx="4.5" fill="var(--primary)" opacity="0.8"/>
+    <rect x="453" y="318" width="64" height="9" rx="4.5" fill="var(--cool-1)"/>
+  </svg>
+  <div class="brand">AI AT WORK</div>
+  <div class="seal" aria-label="Edição em português"><div class="in"></div><span class="t1">EDIÇÃO EM</span><span class="t2">português</span><span class="t3">PT-BR</span></div>
+  <div class="block">
+    <div class="bar"></div>
+    <span class="badge">Guia gratuito para começar</span>
+    <h1>AI at Work:<br>Primeiros passos</h1>
+    <p class="sub">Um guia prático e sem pressa para usar um assistente de IA em tarefas reais do escritório e conferir o que ele entrega.</p>
+  </div>
+  <div class="foot"><span>Sem programação. Basta um navegador de internet.</span><span>[AUTOR: nome do autor]</span></div>
+</div>
+
+<!-- ================= SUMÁRIO ================= -->
+<div class="toc-page">
+  <h2>Sumário</h2>
+  <table class="toc">
+    <tr><td class="n">1</td><td class="t">O que é um assistente de IA</td><td class="pg"><a href="#c1"></a></td></tr>
+    <tr><td class="n">2</td><td class="t">Sua primeira conversa</td><td class="pg"><a href="#c2"></a></td></tr>
+    <tr><td class="n">3</td><td class="t">O pedido em 5 partes</td><td class="pg"><a href="#c3"></a></td></tr>
+    <tr><td class="n">4</td><td class="t">Três tarefas reais, passo a passo</td><td class="pg"><a href="#c4"></a></td></tr>
+    <tr class="sub"><td></td><td class="t">Tarefa 1 · Responder a um e-mail difícil</td><td class="pg"><a href="#t1"></a></td></tr>
+    <tr class="sub"><td></td><td class="t">Tarefa 2 · Resumir um documento longo</td><td class="pg"><a href="#t2"></a></td></tr>
+    <tr class="sub"><td></td><td class="t">Tarefa 3 · Transformar anotações bagunçadas em tabela</td><td class="pg"><a href="#t3"></a></td></tr>
+    <tr><td class="n">5</td><td class="t">Confira antes de confiar</td><td class="pg"><a href="#c5"></a></td></tr>
+    <tr><td class="n">6</td><td class="t">Próximos passos</td><td class="pg"><a href="#c6"></a></td></tr>
+    <tr><td class="n"></td><td class="t">Licença, aviso legal e contato</td><td class="pg"><a href="#legal"></a></td></tr>
+  </table>
+
+  <div class="note">
+    <p><b>Para quem é.</b> Para quem trabalha em escritório (administrativo, financeiro, atendimento ao cliente, pequenas empresas) e quer começar a usar IA com cuidado e bom senso. Você não precisa saber programar. Basta um navegador de internet.</p>
+    <p><b>Quanto tempo leva.</b> De 20 a 30 minutos de leitura. É uma estimativa nossa; não medimos com leitores. Fazer as três tarefas leva um pouco mais.</p>
+    <p><b>Arquivos de prática.</b> Este guia vem com um pequeno arquivo ZIP de prática: <i>AI_at_Work_Guia_Gratuito_Arquivos_PT-BR.zip</i>. Todos os nomes, empresas e números nele são inventados.</p>
+    <p><b>Qual assistente.</b> Os exemplos usam o Claude (claude.ai) no plano gratuito. Os prompts deste guia (as mensagens que você escreve para a IA) foram conferidos com o Claude. Outros assistentes, como o ChatGPT e o Gemini, funcionam de forma parecida, mas não testamos estes prompts neles. Este guia é independente e não tem ligação nem aval da Anthropic, da OpenAI ou do Google.</p>
+  </div>
+</div>
+
+<!-- ================= CAPÍTULO 1 ================= -->
+<chapter id="c1" num="1" kicker="Capítulo 1" title="O que é um assistente de IA" run="O que é um assistente de IA" lead="O que ele faz bem, onde erra e o que nunca colocar nele."/>
+
+<p>Um <b>assistente de IA</b> é um site em que você escreve uma mensagem e um programa de computador escreve uma resposta. IA quer dizer <i>inteligência artificial</i>. Aqui, é um programa que aprendeu com uma quantidade enorme de textos e por isso consegue escrever, reescrever e resumir textos em linguagem simples.</p>
+<p>Você conversa com ele como escreveria para um colega prestativo. Dá para fazer novas perguntas na mesma conversa, e ele lembra o que você disse antes <i>naquela conversa</i>.</p>
+
+<h2>O que ele faz bem</h2>
+<ul class="dots">
+  <li><b>Primeiras versões.</b> E-mails, cartas, relatórios curtos, comunicados.</li>
+  <li><b>Reescrever.</b> Deixar um texto mais curto, mais gentil, mais formal ou mais fácil de ler.</li>
+  <li><b>Resumir.</b> Tirar os pontos principais de um documento longo que você entrega a ele.</li>
+  <li><b>Organizar.</b> Transformar anotações soltas em lista ou tabela.</li>
+  <li><b>Explicar.</b> Dizer, com palavras simples, o que significa um termo, uma fórmula ou um parágrafo.</li>
+</ul>
+
+<h2>Onde ele erra</h2>
+<p class="pull">Ele pode parecer seguro e mesmo assim estar errado.</p>
+<p>O assistente escreve um texto fluente e confiante mesmo quando um dado está errado. Ele pode trocar números, inventar um nome ou uma data, ou “lembrar” de uma regra que não existe. Isso se chama <b>alucinação</b>: uma resposta que parece verdadeira, mas foi inventada. Ele não faz isso de propósito e nem sempre avisa.</p>
+<p>Ele também não conhece sua empresa, seus clientes nem seus arquivos, a não ser que você entregue essas informações. E o conhecimento geral dele pode estar desatualizado.</p>
+<p>Por isso, toda tarefa deste guia termina com uma etapa <b>Confira</b>. É você quem envia o e-mail ou assina o relatório. A decisão continua sendo sua.</p>
+
+<h2>O que nunca colar na conversa</h2>
+<p>Trate a conversa como um e-mail para alguém de fora da empresa. Não cole:</p>
+<watch label="Atenção · Deixe isto de fora">
+  <ul class="dots">
+    <li><b>Dados pessoais:</b> CPF, RG, data de nascimento, endereço residencial, informações de saúde, dados bancários ou de cartão.</li>
+    <li><b>Senhas</b> e códigos de segurança de qualquer tipo.</li>
+    <li><b>Dados de clientes:</b> nomes junto com dados de conta, contratos, histórico de pedidos.</li>
+    <li><b>Documentos internos da empresa:</b> números financeiros, planos, assuntos jurídicos, tudo o que for marcado como interno ou confidencial.</li>
+  </ul>
+</watch>
+<p>Muitas empresas têm uma política escrita sobre ferramentas de IA. <b>Consulte a sua primeiro.</b> Se a empresa não aprovou uma ferramenta, não use essa ferramenta com dados de trabalho. Para praticar, use os arquivos inventados que vêm com este guia, ou tire nomes e números do seu próprio texto antes de colar. Isso vale também para a LGPD, a lei brasileira de proteção de dados pessoais.</p>
+<p class="small">Os serviços de chat também têm configurações de privacidade, por exemplo sobre o uso das suas conversas para melhorar a IA deles. Essas opções e os nomes delas mudam com o tempo. Abra a página de configurações do serviço que você usa e leia as opções atuais.</p>
+
+<!-- ================= CAPÍTULO 2 ================= -->
+<chapter id="c2" num="2" kicker="Capítulo 2" title="Sua primeira conversa" lead="Abrir o site, criar uma conta, escrever, anexar um arquivo e começar do zero."/>
+
+<p>Os sites mudam de visual de vez em quando, então sua tela pode não ficar igual aos desenhos abaixo. Procure as mesmas partes: uma caixa para escrever, um botão para anexar arquivo e um jeito de começar uma conversa nova.</p>
+
+<h3>Passo 1 · Abra o site e crie uma conta</h3>
+<ol class="num">
+  <li>Abra seu navegador de internet (por exemplo, Chrome, Edge, Safari ou Firefox).</li>
+  <li>Clique na barra de endereço, no alto da tela, digite <b>claude.ai</b> e aperte <b>Enter</b>.</li>
+  <li>Escolha a opção de criar conta. Você pode usar um endereço de e-mail ou uma conta que você já tenha, como a do Google, se o site oferecer.</li>
+  <li>Se você se cadastrar com e-mail, o site manda uma mensagem. Abra seu e-mail, encontre essa mensagem e clique no link ou digite o código que vem nela.</li>
+  <li>Responda às perguntas rápidas que aparecerem (como o seu nome). Quando aparecer uma caixa de texto grande, está tudo pronto.</li>
+</ol>
+<p class="small">Se a sua empresa oferece uma ferramenta de IA própria, use essa no trabalho e siga as orientações da empresa.</p>
+
+<div class="fig">
+<svg viewBox="0 0 340 214" width="340pt" height="214pt">
+  <rect x="1" y="1" width="338" height="212" rx="6" fill="var(--white)" stroke="var(--cool-1)" stroke-width="1.2"/>
+  <path d="M1 7a6 6 0 0 1 6-6h326a6 6 0 0 1 6 6v14H1z" fill="var(--info-tint-2)"/>
+  <circle cx="12" cy="11" r="2.4" fill="var(--cool-2)"/><circle cx="21" cy="11" r="2.4" fill="var(--cool-2)"/><circle cx="30" cy="11" r="2.4" fill="var(--cool-2)"/>
+  <rect x="48" y="5" width="186" height="12" rx="6" fill="var(--white)" stroke="var(--cool-2)" stroke-width="0.8"/>
+  <text x="58" y="13.6" font-family="Inter" font-size="6" fill="var(--muted-2)">endereço do assistente na internet</text>
+  <rect x="1" y="21" width="86" height="192" fill="var(--paper)"/>
+  <rect x="8" y="31" width="72" height="16" rx="4" fill="var(--white)" stroke="var(--primary)" stroke-width="1"/>
+  <text x="15" y="42" font-family="Inter" font-weight="700" font-size="6.6" fill="var(--primary)">+ Novo chat</text>
+  <text x="10" y="62" font-family="Inter" font-weight="700" font-size="5" letter-spacing="0.6" fill="var(--muted-2)">RECENTES</text>
+  <rect x="10" y="68" width="60" height="4" rx="2" fill="var(--line-2)"/><rect x="10" y="77" width="50" height="4" rx="2" fill="var(--line-2)"/><rect x="10" y="86" width="56" height="4" rx="2" fill="var(--line-2)"/>
+  <circle cx="16" cy="198" r="5" fill="var(--line-2)"/><rect x="26" y="196" width="36" height="4" rx="2" fill="var(--line-2)"/>
+  <text x="212" y="84" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="var(--ink)">Como posso ajudar hoje?</text>
+  <rect x="112" y="137" width="206" height="50" rx="6" fill="var(--white)" stroke="var(--primary)" stroke-width="1.3"/>
+  <text x="124" y="153" font-family="Inter" font-size="6.4" fill="var(--muted-2)">Digite sua mensagem aqui...</text>
+  <circle cx="126" cy="175" r="5.2" fill="var(--white)" stroke="var(--muted-2)" stroke-width="0.9"/><text x="126" y="177.6" text-anchor="middle" font-family="Inter" font-size="7.5" fill="var(--muted)">+</text>
+  <rect x="297" y="167" width="14" height="14" rx="3" fill="var(--primary)"/><path d="M304 177.5v-7M300.8 173.4l3.2-3.2 3.2 3.2" stroke="var(--white)" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Inter" font-weight="700" font-size="6.5" fill="var(--primary-deep)" text-anchor="middle">
+    <circle cx="246" cy="11" r="6" fill="var(--accent)"/><text x="246" y="13.4">1</text>
+    <circle cx="89" cy="39" r="6" fill="var(--accent)"/><text x="89" y="41.4">2</text>
+    <circle cx="318" cy="137" r="6" fill="var(--accent)"/><text x="318" y="139.4">3</text>
+    <circle cx="112" cy="175" r="6" fill="var(--accent)"/><text x="112" y="177.4">4</text>
+    <circle cx="318" cy="174" r="6" fill="var(--accent)"/><text x="318" y="176.4">5</text>
+  </g>
+</svg>
+<p class="cap"><span class="lab">Ilustração, não é captura de tela</span>Uma página de chat simplificada. <b>1</b> O endereço do site. <b>2</b> Começar uma conversa nova. <b>3</b> A caixa de mensagem, onde você escreve. <b>4</b> Anexar um arquivo (costuma ser um + ou um clipe). <b>5</b> Enviar.</p>
+</div>
+
+<h3>Passo 2 · Escreva sua primeira mensagem</h3>
+<p>Clique dentro da caixa de mensagem (<b>3</b>) e escreva. Para pular uma linha sem enviar, segure <b>Shift</b> e aperte <b>Enter</b>. Quando terminar, aperte <b>Enter</b> ou clique no botão de enviar (<b>5</b>).</p>
+<tryit-simple label="Experimente · Uma primeira mensagem segura"><p>Escreva: <i>Olá. Estou começando a usar assistentes de IA. Em três frases curtas, me diga em que você pode ajudar num trabalho de escritório.</i></p></tryit-simple>
+
+<h3>Passo 3 · Anexe um arquivo</h3>
+<p>Clique no botão de anexar (<b>4</b>). Abre uma janela com os arquivos do seu computador. Encontre o arquivo, clique nele uma vez e depois em <b>Abrir</b>. O arquivo aparece como um pequeno cartão acima ou dentro da caixa de mensagem. Então escreva seu pedido e envie. Você também pode arrastar um arquivo de uma pasta e soltar na página do chat.</p>
+<p>Arquivos de texto, documentos do Word, PDFs e planilhas costumam funcionar. Arquivos muito grandes podem ser recusados ou lidos só em parte. Se isso acontecer, tente um arquivo menor.</p>
+
+<div class="fig">
+<svg viewBox="0 0 330 200" width="330pt" height="200pt">
+  <rect x="1" y="1" width="328" height="198" rx="6" fill="var(--white)" stroke="var(--cool-1)" stroke-width="1.2"/>
+  <rect x="134" y="12" width="182" height="54" rx="7" fill="var(--info-tint)"/>
+  <rect x="144" y="20" width="92" height="14" rx="3" fill="var(--white)" stroke="var(--cool-1)" stroke-width="0.8"/>
+  <rect x="149" y="23.5" width="6" height="7.5" rx="1" fill="none" stroke="var(--ink-3)" stroke-width="0.8"/>
+  <text x="159" y="30" font-family="Inter" font-size="5.8" fill="var(--ink-2)">1_email_cliente.txt</text>
+  <rect x="144" y="42" width="160" height="4" rx="2" fill="var(--cool-1)"/><rect x="144" y="52" width="112" height="4" rx="2" fill="var(--cool-1)"/>
+  <text x="306" y="76" text-anchor="end" font-family="Inter" font-size="5.4" fill="var(--muted-2)">Você</text>
+  <circle cx="19" cy="91" r="6.5" fill="var(--primary)"/><path d="M16 91.2l2.2 2.2 4-4.3" fill="none" stroke="var(--white)" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="32" y="86" font-family="Inter" font-size="5.4" fill="var(--muted-2)">Assistente</text>
+  <rect x="32" y="94" width="232" height="4" rx="2" fill="var(--cool-1)"/><rect x="32" y="104" width="260" height="4" rx="2" fill="var(--cool-1)"/>
+  <rect x="32" y="114" width="210" height="4" rx="2" fill="var(--cool-1)"/><rect x="32" y="124" width="148" height="4" rx="2" fill="var(--cool-1)"/>
+  <rect x="32" y="136" width="40" height="12" rx="3" fill="var(--white)" stroke="var(--cool-1)" stroke-width="0.8"/>
+  <rect x="37" y="139" width="5" height="6" rx="1" fill="none" stroke="var(--ink-3)" stroke-width="0.7"/>
+  <text x="45" y="144.5" font-family="Inter" font-size="5.6" fill="var(--ink-2)">Copiar</text>
+  <rect x="12" y="164" width="306" height="24" rx="6" fill="var(--white)" stroke="var(--primary)" stroke-width="1.3"/>
+  <text x="24" y="178.5" font-family="Inter" font-size="6.2" fill="var(--muted-2)">Responder... (por exemplo: "Deixe mais curto")</text>
+  <g font-family="Inter" font-weight="700" font-size="6.5" fill="var(--primary-deep)" text-anchor="middle">
+    <circle cx="134" cy="12" r="6" fill="var(--accent)"/><text x="134" y="14.4">1</text>
+    <circle cx="294" cy="98" r="6" fill="var(--accent)"/><text x="294" y="100.4">2</text>
+    <circle cx="80" cy="142" r="6" fill="var(--accent)"/><text x="80" y="144.4">3</text>
+    <circle cx="318" cy="176" r="6" fill="var(--accent)"/><text x="318" y="178.4">4</text>
+  </g>
+</svg>
+<p class="cap"><span class="lab">Ilustração, não é captura de tela</span>Uma conversa. <b>1</b> Sua mensagem, com o arquivo anexado. <b>2</b> A resposta do assistente. <b>3</b> Copiar a resposta para colar em outro lugar. <b>4</b> Escrever um novo pedido, como “Deixe mais curto”.</p>
+</div>
+
+<h3>Passo 4 · Peça ajustes</h3>
+<p>A primeira resposta é um rascunho. Responda na mesma conversa para melhorar: <i>“Deixe mais curto”</i>, <i>“Mais formal, por favor”</i>, <i>“Tire o segundo parágrafo”</i> ou <i>“A data está errada: é 16/10.”</i></p>
+
+<h3>Passo 5 · Comece uma conversa nova para cada tarefa</h3>
+<p>Clique em <b>Novo chat</b> (<b>2</b>) sempre que mudar de tarefa. Em alguns sites o botão se chama <b>Nova conversa</b>. Uma conversa nova evita que detalhes da tarefa anterior (nomes, datas, tom) apareçam na próxima. As conversas antigas costumam ficar listadas na lateral, para você voltar a elas quando quiser.</p>
+
+<!-- ================= CAPÍTULO 3 ================= -->
+<chapter id="c3" num="3" kicker="Capítulo 3" title="O pedido em 5 partes" lead="Uma receita curta que transforma uma pergunta vaga num pedido claro."/>
+
+<p>A maioria das respostas fracas vem de pedidos curtos e vagos. O assistente não vê sua mesa, seu cliente nem seu chefe. Ele só sabe o que você escreve. O <b>prompt</b> é a mensagem que você envia a ele. Esta receita ajuda a colocar as partes importantes em todo prompt, sempre na mesma ordem.</p>
+
+<table class="recipe">
+  <tr><td class="k">1 Objetivo</td><td class="v">O que você quer que seja feito, em uma frase.</td></tr>
+  <tr><td class="k">2 Contexto</td><td class="v">A situação: para quem é, o que aconteceu, o que vai anexado.</td></tr>
+  <tr><td class="k">3 Requisitos</td><td class="v">O que a resposta precisa ter ou fazer.</td></tr>
+  <tr><td class="k">4 Restrições</td><td class="v">O que ela não pode fazer (nada de chutar, nada de prometer, limite de palavras).</td></tr>
+  <tr><td class="k">5 Resultado esperado</td><td class="v">O que você quer receber e em que formato: um e-mail, uma lista, uma tabela.</td></tr>
+</table>
+
+<h3>Antes</h3>
+<div class="info"><div class="box-head">{{ico:info}}Um pedido vago</div><p><i>Escreva uma resposta para esta cliente irritada.</i></p></div>
+<p>O assistente precisa adivinhar tudo: o que você pode oferecer, o que não pode prometer, o tamanho da resposta e quem assina. Adivinhação leva a detalhes inventados, como um reembolso que sua loja não oferece.</p>
+
+<h3>Depois</h3>
+<p>Aqui está o mesmo pedido escrito com as cinco partes. Você vai usá-lo na Tarefa 1.</p>
+
+<tryit id="F01" file="F01_responder_email_dificil.txt" attach="1_email_cliente.txt|1_anotacoes_gerente.txt">
+Objetivo: Me ajude a escrever uma resposta educada e calma para uma cliente chateada.
+Contexto: Trabalho numa pequena loja de utilidades domésticas. O e-mail da cliente e as anotações da minha gerente estão anexados. O pedido chegou atrasado e uma das tigelas veio trincada. O atraso foi culpa nossa: não avisamos a cliente.
+Requisitos:
+- Agradeça à cliente e peça desculpas uma vez, de forma clara.
+- Ofereça a troca gratuita da tigela e diga quando ela será enviada.
+- Mencione o crédito na loja como opção.
+- Use apenas as informações dos arquivos anexados.
+Restrições:
+- Não prometa reembolso.
+- Não ponha a culpa no fornecedor nem na transportadora.
+- No máximo 170 palavras. Sem pontos de exclamação.
+Resultado esperado: Uma linha de assunto e o texto do e-mail, pronto para colar. Depois do e-mail, liste as informações sobre as quais você ficou em dúvida.
+</tryit>
+
+<p>Fica mais longo, mas cada linha economiza uma correção depois. Os rótulos (“Objetivo:”, “Contexto:”) só servem para você lembrar das partes.</p>
+
+<div class="fig">
+<svg viewBox="0 0 330 168" width="330pt" height="168pt">
+  <ellipse cx="160" cy="84" rx="100" ry="58" fill="none" stroke="var(--cool-2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M95 56 Q110 40 132 34" fill="none" stroke="var(--primary)" stroke-width="1.6"/><path d="M132 34l-7-3.2 1.2 7z" fill="var(--primary)"/>
+  <path d="M206 34 Q236 42 250 62" fill="none" stroke="var(--primary)" stroke-width="1.6"/><path d="M250 62l-1.3-7.6-5.6 4.2z" fill="var(--primary)"/>
+  <path d="M232 128 Q212 140 192 142" fill="none" stroke="var(--primary)" stroke-width="1.6"/><path d="M192 142l7 3.4-0.6-7z" fill="var(--primary)"/>
+  <path d="M116 138 Q92 124 84 104" fill="none" stroke="var(--primary)" stroke-width="1.6"/><path d="M84 104l-0.8 7.6 6.2-3.4z" fill="var(--primary)"/>
+  <g font-family="Inter" text-anchor="middle">
+    <rect x="124" y="16" width="72" height="32" rx="4" fill="var(--primary)"/><text x="160" y="31" font-weight="700" font-size="9" fill="var(--white)">2 Ler</text><text x="160" y="41" font-size="5.6" fill="var(--on-dark)">a resposta inteira</text>
+    <rect x="42" y="70" width="76" height="32" rx="4" fill="var(--primary)"/><text x="80" y="85" font-weight="700" font-size="9" fill="var(--white)">1 Pedir</text><text x="80" y="95" font-size="5.6" fill="var(--on-dark)">pedido em 5 partes</text>
+    <rect x="216" y="70" width="80" height="32" rx="4" fill="var(--accent)"/><text x="256" y="85" font-weight="700" font-size="9" fill="var(--primary-deep)">3 Conferir</text><text x="256" y="95" font-size="5.6" fill="var(--primary-deep)">dados, números, tom</text>
+    <rect x="124" y="122" width="72" height="32" rx="4" fill="var(--primary)"/><text x="160" y="137" font-weight="700" font-size="9" fill="var(--white)">4 Ajustar</text><text x="160" y="147" font-size="5.6" fill="var(--on-dark)">pedir mudanças</text>
+    <text x="160" y="82" font-weight="700" font-size="7.2" fill="var(--primary)">A decisão</text><text x="160" y="92" font-weight="700" font-size="7.2" fill="var(--primary)">é sua</text>
+  </g>
+</svg>
+<p class="cap">O ciclo de trabalho que você vai usar em todas as tarefas: <b>Pedir</b> com as 5 partes, <b>Ler</b> a resposta inteira, <b>Conferir</b> com seus arquivos e <b>Ajustar</b> pedindo mudanças.</p>
+</div>
+
+<!-- ================= CAPÍTULO 4 ================= -->
+<chapter id="c4" num="4" kicker="Capítulo 4" title="Três tarefas reais, passo a passo" run="Três tarefas reais" lead="Um e-mail, um resumo e uma tabela. Cada uma com o prompt exato, o que esperar e como conferir."/>
+
+<p>Antes de cada tarefa, descompacte os arquivos de prática. (Na maioria dos computadores: clique com o botão direito no arquivo ZIP e escolha <b>Extrair tudo</b> ou <b>Abrir</b>.) Comece uma conversa nova para cada tarefa, anexe os arquivos indicados, cole o prompt e envie.</p>
+<p class="small">Os exemplos de resposta abaixo são trechos de respostas geradas pelo Claude com os arquivos de prática, encurtados onde aparece [...]. A sua resposta vai sair com outras palavras a cada vez, e isso é normal. O que importa é ela passar na conferência.</p>
+
+<task id="t1" label="Tarefa 1" title="Responder a um e-mail difícil"/>
+<p>Uma cliente antiga está chateada: o pedido dela chegou duas semanas atrasado e uma das tigelas veio trincada. Você quer responder com educação, assumir o erro e resolver, sem prometer o que a loja não oferece.</p>
+<div class="mini">O prompt</div>
+<p>Anexe os dois arquivos e use o prompt do Capítulo 3 (Prompt F01). Ele está impresso lá por inteiro.</p>
+<div class="mini">O que esperar</div>
+<p>Uma linha de assunto, um e-mail curto e uma lista de pontos em que o assistente ficou em dúvida. Essa última lista é útil: mostra onde olhar primeiro.</p>
+
+<answer>
+<p>Assunto: Seu pedido nº 48213 – tigela nova a caminho</p>
+<p>Olá, Lúcia,</p>
+<p>Obrigada por nos avisar e por ser nossa cliente há tantos anos.</p>
+<p>Seu jogo de tigelas chegou muito depois do prazo que prometemos, não avisamos você sobre o atraso, e uma das tigelas veio trincada. Sinto muito. Devíamos ter mantido você informada, e entendo a decepção, ainda mais por ser um presente de aniversário.</p>
+<p>Veja o que podemos fazer:</p>
+<p class="gap">[...]</p>
+</answer>
+
+<check>
+  <li>O número do pedido (48213) e o nome da cliente estão certos.</li>
+  <li>Nada promete reembolso. O crédito na loja aparece como alternativa.</li>
+  <li>O prazo de envio bate com as anotações (até 2 dias úteis).</li>
+  <li>Ninguém mais leva a culpa pelo atraso.</li>
+  <li>A assinatura é da pessoa certa, e o tom é um que você usaria.</li>
+</check>
+
+<task id="t2" label="Tarefa 2" title="Resumir um documento longo"/>
+<p>Chegou no seu e-mail um comunicado de três páginas sobre as novas regras de trabalho híbrido. Você quer saber, em dois minutos, o que muda e o que você precisa fazer.</p>
+
+<tryit id="F02" file="F02_resumir_documento.txt" attach="2_comunicado_trabalho_hibrido.txt">
+Objetivo: Resuma o comunicado anexado para que eu entenda tudo em dois minutos.
+Contexto: Sou funcionário e recebi este comunicado. Quero saber o que muda para mim e o que preciso fazer.
+Requisitos:
+- Dê exatamente 5 pontos principais, com uma ou duas frases cada, em linguagem simples.
+- Depois, dê exatamente 3 ações que eu mesmo preciso fazer, cada uma com o prazo escrito no comunicado.
+- Use apenas informações do comunicado.
+Restrições:
+- Não acrescente conselhos nem opiniões.
+- Se uma data ou um detalhe não estiver claro no comunicado, diga isso em vez de chutar.
+Resultado esperado: Duas listas numeradas curtas, com os títulos "Pontos principais" e "Minhas 3 ações".
+</tryit>
+
+<div class="mini">O que esperar</div>
+<p>Cinco pontos principais numerados e três ações com prazo. O assistente também pode apontar detalhes pouco claros, como datas escritas sem o ano.</p>
+
+<answer>
+<p><b>Pontos principais</b></p>
+<p>1. Dois dias por semana no escritório: a partir de 03/11, quem está no regime híbrido trabalha no escritório às terças e quintas (os “dias fixos”). Nos outros três dias úteis, você pode trabalhar de casa ou do escritório, se o seu gestor concordar. Se você já trabalha só no escritório, ou tem um acordo de trabalho remoto por escrito com o RH, nada muda para você.</p>
+<p>2. O período do Imposto de Renda é diferente: de 15 de março a 29 de maio, todos trabalham no escritório pelo menos quatro dias por semana. O comunicado não diz o ano.</p>
+<p class="gap">[...]</p>
+<p><b>Minhas 3 ações</b></p>
+<p>1. Fazer o treinamento on-line “Trabalho seguro em casa” (cerca de 25 minutos). A equipe de TI vai mandar o link por e-mail. Prazo: até 30/10.</p>
+<p>2. Pedir monitor, teclado e mouse para casa pelo formulário do suporte de TI, se quiser. Prazo: até 30/10. Pedidos feitos depois disso ainda serão atendidos, mas com mais demora.</p>
+<p>3. Mandar comentários sobre esta versão preliminar para a Administração do Escritório. Prazo: até 25/09.</p>
+</answer>
+
+<check>
+  <li>Abra o comunicado e encontre cada prazo que o resumo cita. A data é a mesma?</li>
+  <li>Falta alguma coisa importante? Passe os olhos pelos títulos do comunicado.</li>
+  <li>O resumo acrescentou algum conselho ou informação que não está no comunicado? Tire.</li>
+</check>
+<watch label="Atenção"><p>Um resumo deixa coisas de fora, e é para isso que ele serve. Para tudo o que afeta seu salário, seu contrato ou sua saúde, leia você mesmo o trecho original.</p></watch>
+
+<task id="t3" label="Tarefa 3" title="Transformar anotações bagunçadas em tabela"/>
+<p>Você fez anotações rápidas durante quatro ligações com empresas de limpeza. Agora precisa comparar os orçamentos lado a lado.</p>
+
+<tryit id="F03" file="F03_anotacoes_em_tabela.txt" attach="3_anotacoes_fornecedores.txt">
+Objetivo: Transforme minhas anotações bagunçadas numa tabela de comparação organizada.
+Contexto: As anotações anexadas são de ligações com quatro empresas de limpeza de escritório. Preciso comparar os orçamentos.
+Requisitos:
+- Uma linha por empresa.
+- Colunas: Empresa, Preço por mês, Visitas por semana, Duração do contrato, Material incluso?, Data de início, Extras.
+- Copie os números exatamente como estão nas anotações.
+- Se faltar alguma informação nas anotações, escreva "não informado".
+Restrições:
+- Não faça nenhuma conta e não recomende nenhuma empresa.
+Resultado esperado: Só a tabela. Depois, uma linha dizendo o que nas anotações você não teve certeza de como ler.
+</tryit>
+
+<div class="mini">O que esperar</div>
+<p>Uma tabela com uma linha por empresa e, depois, uma linha sobre o que o assistente achou difícil de entender.</p>
+
+<answer>
+<table>
+  <tr><th>Empresa</th><th>Preço por mês</th><th>Visitas por semana</th><th>Duração do contrato</th><th>Material incluso?</th><th>Data de início</th><th>Extras</th></tr>
+  <tr><td>Limpa Bem Serviços</td><td>R$ 3.450/mês</td><td>3x por semana (seg, qua, sex), à noite</td><td>contrato mínimo de 12 meses</td><td>Sim (“eles trazem o próprio material”)</td><td>10/11</td><td>não informado</td></tr>
+  <tr><td>Vista Clara Conservação</td><td>3.960 por mês</td><td>5 dias/semana</td><td>mês a mês (sem contrato longo)</td><td>Sim</td><td>“até 2 semanas depois de assinar”</td><td>não informado</td></tr>
+  <tr><td>Sempre Verde Facilities</td><td>R$ 2.940/mês</td><td>2x por semana (ter + sex)</td><td>6 meses</td><td>Não (estimam uns R$ 180/mês a mais para a gente comprar)</td><td>01/12</td><td>Limpeza dos vidros a cada 3 meses, grátis</td></tr>
+  <tr><td>Brilho Total Limpeza</td><td>R$ 4.200/mês</td><td>5x por semana</td><td>12 meses</td><td>Sim</td><td>03/11</td><td>1º mês com 10% de desconto</td></tr>
+</table>
+</answer>
+
+<check>
+  <li>Ponha suas anotações ao lado da tabela. Confira cada preço, uma linha de cada vez.</li>
+  <li>Confira os extras: a limpeza de vidros grátis e o desconto de 10% no primeiro mês são de empresas diferentes.</li>
+  <li>Procure os “não informado”. A informação falta mesmo nas suas anotações?</li>
+</check>
+
+<p>Para levar a tabela para uma planilha, selecione a tabela no chat, copie e cole numa planilha vazia. Se as colunas não ficarem alinhadas, peça: <i>“Me dê a mesma tabela em formato CSV, separado por ponto e vírgula.”</i> (CSV é um formato de texto simples que as planilhas conseguem abrir. No Brasil, o Excel costuma esperar ponto e vírgula entre as colunas.)</p>
+
+<!-- ================= CAPÍTULO 5 ================= -->
+<chapter id="c5" num="5" kicker="Capítulo 5" title="Confira antes de confiar" lead="Dois minutos de conferência que evitam a maioria dos erros."/>
+
+<p>Antes de enviar, assinar ou compartilhar qualquer coisa que o assistente escreveu, passe por esta lista. Deixe seus arquivos originais abertos ao lado da resposta.</p>
+
+<table class="grid">
+  <tr><th>O que conferir</th><th>Como fazer</th></tr>
+  <tr><td class="k">Números</td><td>Compare cada valor, quantidade e porcentagem com a fonte. Refaça as contas na calculadora ou numa planilha.</td></tr>
+  <tr><td class="k">Nomes</td><td>Pessoas, empresas, produtos. Confira a grafia e se cada nome está no lugar certo.</td></tr>
+  <tr><td class="k">Datas</td><td>Dia, mês e dia da semana. A data e o dia da semana precisam bater no calendário.</td></tr>
+  <tr><td class="k">Fontes e informações</td><td>Tudo o que não veio do seu arquivo (uma regra, uma lei, uma estatística, uma citação) precisa ser confirmado numa fonte confiável ou sair do texto.</td></tr>
+  <tr><td class="k">Promessas</td><td>Reembolsos, descontos, prazos, garantias. Deixe só o que você tem autorização para oferecer.</td></tr>
+  <tr><td class="k">Tom</td><td>Leia em voz alta. Você diria isso para essa pessoa? Está duro demais, íntimo demais, longo demais?</td></tr>
+</table>
+
+<tryit-simple label="Experimente · Peça ajuda ao assistente para conferir"><p>Depois de qualquer resposta, escreva: <i>Liste todos os nomes, números e datas da sua resposta e diga de onde veio cada um: do meu arquivo, da minha mensagem ou do seu conhecimento geral.</i> O que vier marcado como “conhecimento geral” merece uma segunda olhada.</p></tryit-simple>
+
+<watch label="Nunca deixe a IA decidir sozinha"><p>Não use uma resposta de IA sem a revisão de uma pessoa qualificada para decisões sobre pessoas (contratação, demissão, avaliação de desempenho), dinheiro, questões jurídicas, impostos ou saúde.</p></watch>
+
+<!-- ================= CAPÍTULO 6 ================= -->
+<chapter id="c6" num="6" kicker="Capítulo 6" title="Próximos passos" lead="Continue praticando com as suas tarefas do dia a dia."/>
+
+<p>Agora você tem o básico: um jeito seguro de começar, uma receita para pedidos claros e o hábito de conferir. O melhor próximo passo é usar isso numa tarefa pequena e real por dia, com dados inventados ou sem nomes quando o conteúdo for sensível.</p>
+<p>Se quiser ir além, existe um guia completo pago: <b>AI at Work: O guia do dia a dia</b>. Ele cobre e-mail, documentos, planilhas, notas fiscais em PDF, reuniões e planejamento, com 21 prompts conferidos com o Claude, exemplos de resposta, glossário, uma seção para quando algo dá errado e um conjunto completo de arquivos de prática. Ele também aprofunda o uso seguro da IA no trabalho. O preço é <span class="ph">[PREÇO]</span> e você encontra o guia aqui: <span class="ph">[LINK_KIWIFY_PAGO]</span>.</p>
+<p>Se você não gostar, tem 7 dias a partir da compra para pedir o dinheiro de volta, sem precisar explicar o motivo.</p>
+<p>De qualquer forma, esperamos que este guia gratuito já seja útil por si só. Obrigado pela leitura.</p>
+
+<div class="dots-end">●●●</div>
+
+<div class="legal" id="legal">
+  <h2 class="h-plain">Licença, aviso legal e contato</h2>
+  <h3>Licença</h3>
+  <p>Este guia gratuito e seus arquivos de prática podem ser lidos, impressos e compartilhados de graça, sem alterações, por inteiro e com crédito ao autor. Para indicar o guia a alguém, use o link oficial: <span class="ph">[LINK_GRATUITO_PT]</span>. Não é permitido vender o material nem modificá-lo e repassá-lo como se fosse seu.</p>
+  <h3>Aviso legal</h3>
+  <p>Material educativo. Assistentes de IA podem produzir informações incorretas ou inventadas; revise sempre as respostas. Este guia não é orientação jurídica, tributária, contábil, financeira nem médica. Não há garantia.</p>
+  <p>As telas mostradas são ilustrações simplificadas, não capturas de tela. Sites, recursos, planos e limites dos serviços de IA mudam com frequência; consulte as páginas do próprio serviço para ver as informações atuais. Os nomes de produtos (Claude, ChatGPT, Gemini) pertencem aos seus donos e aparecem aqui só para identificá-los. Este guia não é afiliado, patrocinado nem endossado pela Anthropic, pela OpenAI ou pelo Google.</p>
+  <h3>Arquivos de prática</h3>
+  <p>Todos os arquivos de prática são fictícios. Todas as pessoas, empresas, endereços, e-mails e números neles são inventados. Os endereços de e-mail usam o domínio reservado “example.com”.</p>
+  <h3>Como os prompts foram conferidos</h3>
+  <p>Cada prompt deste guia foi rodado no Claude com os arquivos de prática, e a resposta foi comparada com uma lista de resultados esperados. Os exemplos de resposta são trechos dessas respostas. Isso não garante a mesma resposta para você: as respostas de IA variam de uma vez para outra.</p>
+  <h3>Contato</h3>
+  <p>Dúvidas ou correções: greyworks.support@gmail.com</p>
+  <p class="sign">AI at Work: Primeiros passos · Edição em português · Versão 1.0 · [AUTOR: nome do autor]</p>
+</div>
+
+</body>
+</html>

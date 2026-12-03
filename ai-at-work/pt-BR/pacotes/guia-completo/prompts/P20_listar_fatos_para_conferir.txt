@@ -1,0 +1,8 @@
+Olhe de novo a sua última resposta nesta conversa.
+Faça uma lista de todas as informações dela que eu devo conferir antes de usar: nomes, números, datas, preços, leis, regras e citações.
+Para cada uma, me diga:
+- a informação, exatamente como você escreveu,
+- de onde ela veio (do meu arquivo, da minha mensagem ou do seu conhecimento geral),
+- quanta certeza você tem (alta, média, baixa),
+- como eu poderia conferir.
+Não mude nem defenda a resposta. Só faça a lista.

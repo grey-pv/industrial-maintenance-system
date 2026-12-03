@@ -1,0 +1,22 @@
+AI at Work: O guia do dia a dia - Edição em português
+Pacote de arquivos
+
+O que tem aqui:
+
+prompts/
+  Um arquivo de texto para cada prompt do guia (P01 a P21), mais um modelo em branco (P00).
+  Para copiar sem erro: abra o arquivo, aperte Ctrl+A para selecionar tudo e Ctrl+C para copiar.
+  Depois cole na conversa com Ctrl+V.
+
+arquivos_de_pratica/
+  Os arquivos que você anexa em cada tarefa. O número no começo do nome é o número do prompt.
+  Todos são fictícios: pessoas, empresas, CNPJs, telefones e valores são inventados.
+  Os arquivos .csv usam ponto e vírgula entre as colunas e abrem direto no Excel em português.
+
+SHA256SUMS.txt
+  "Impressões digitais" dos arquivos de prompt. Você não precisa dele.
+
+LICENCA.txt
+  O que você pode e o que não pode fazer com este material.
+
+Dúvidas: greyworks.support@gmail.com

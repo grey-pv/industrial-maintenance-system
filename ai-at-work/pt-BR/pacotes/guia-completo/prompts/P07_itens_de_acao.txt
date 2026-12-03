@@ -1,0 +1,10 @@
+Objetivo: Tire todos os itens de ação do relatório anexado.
+Contexto: Preciso acompanhar quem está fazendo o quê, e até quando.
+Requisitos:
+- Faça uma tabela com estas colunas: Ação, Responsável, Prazo, Observações.
+- Uma linha por ação. Inclua todas as ações que o relatório atribui a alguém, mesmo as pequenas.
+- Copie nomes e datas exatamente. Se não houver responsável ou prazo, escreva "não informado".
+Restrições:
+- Não invente responsáveis nem prazos.
+- Não inclua o que for só problema ou ideia, sem ação.
+Resultado esperado: A tabela e, depois, uma linha dizendo quantas ações você encontrou.

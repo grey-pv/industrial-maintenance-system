@@ -1,0 +1,11 @@
+Objetivo: Traduza para o espanhol a mensagem anexada.
+Contexto: A leitora é dona de uma pequena padaria. A língua materna dela é o espanhol (ela é argentina).
+Requisitos:
+- Mantenha o mesmo tom cordial e educado.
+- Use o tratamento formal "usted".
+- Mantenha todos os nomes e números exatamente como estão.
+- Onde a mensagem pede para responder "aprovado", diga que ela pode responder "aprobado".
+- Não mude nenhuma informação.
+Restrições:
+- Não acrescente frases novas.
+Resultado esperado: Só o texto em espanhol. Depois, separado, uma lista curta das expressões em que você precisou escolher entre dois sentidos.

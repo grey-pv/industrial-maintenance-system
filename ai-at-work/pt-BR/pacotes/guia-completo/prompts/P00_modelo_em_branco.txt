@@ -1,0 +1,13 @@
+Objetivo: [o que você quer que seja feito, em uma frase]
+
+Contexto: [a situação, para quem é, o que vai anexado]
+
+Requisitos:
+- [o que a resposta precisa ter]
+- [use só as informações do meu arquivo]
+
+Restrições:
+- [o que ela não pode fazer]
+- [não chute; diga se faltar alguma informação]
+
+Resultado esperado: [um e-mail / uma lista / uma tabela], [tamanho]

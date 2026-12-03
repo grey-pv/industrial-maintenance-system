@@ -1,0 +1,30 @@
+/* Variante para impressão (como a edição EN “_PRINT”): sem fundos de cor,
+   caixas só com contorno, capa clara com faixa no topo. Economiza tinta. */
+.cover, .cover.dark { background: var(--white); }
+.cover .circle { display: none; }
+.cover::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26pt; background: var(--primary); }
+.cover.dark::after { display: none; }
+.cover.dark .brand { color: var(--accent-text); }
+.cover.dark h1 { color: var(--primary-deep); }
+.cover.dark .sub { color: var(--ink-3); }
+.cover.dark .foot { color: var(--ink); border-top-color: var(--primary); }
+.cover.dark .badge { background: var(--accent); color: var(--primary-deep); }
+.cover.dark .seal, .seal { background: var(--white); color: var(--primary); }
+.cover.dark .seal .t1, .cover.dark .seal .t3 { color: var(--accent-text); }
+.art-screen { display: none; }
+.art-print { display: block !important; }
+
+.band, .book-pb .band { background: var(--white); border-top: 7pt solid var(--primary); padding-top: 50pt; }
+.book-pb .band .num, .band .num { color: var(--ghost); }
+.book-pb .band .kicker { color: var(--accent-text); }
+.book-pb .band h1 { color: var(--primary-deep); }
+.book-pb .band .lead { color: var(--ink-3); }
+
+.tryit { background: var(--white); border: 0.75pt solid var(--cool-2); border-left: 5pt solid var(--primary); }
+.pid { border: 0.75pt solid var(--cool-2); }
+.check { background: var(--white); border: 0.75pt solid var(--line-2); border-left: 4pt solid var(--ok); }
+.mistake, .watch { background: var(--white); border: 0.75pt solid var(--line-2); border-left: 4pt solid var(--accent); }
+.info { background: var(--white); border: 0.75pt solid var(--line-2); border-left: 4pt solid var(--line-3); }
+.note { background: var(--white); border: 0.75pt solid var(--line-2); }
+table.grid tr:nth-child(odd) td { background: var(--white); }
+table.recipe td.v { background: var(--white); border: 0.75pt solid var(--line); border-left: none; }

@@ -1,0 +1,10 @@
+Objetivo: Resuma o comunicado anexado para que eu entenda tudo em dois minutos.
+Contexto: Sou funcionário e recebi este comunicado. Quero saber o que muda para mim e o que preciso fazer.
+Requisitos:
+- Dê exatamente 5 pontos principais, com uma ou duas frases cada, em linguagem simples.
+- Depois, dê exatamente 3 ações que eu mesmo preciso fazer, cada uma com o prazo escrito no comunicado.
+- Use apenas informações do comunicado.
+Restrições:
+- Não acrescente conselhos nem opiniões.
+- Se uma data ou um detalhe não estiver claro no comunicado, diga isso em vez de chutar.
+Resultado esperado: Duas listas numeradas curtas, com os títulos "Pontos principais" e "Minhas 3 ações".

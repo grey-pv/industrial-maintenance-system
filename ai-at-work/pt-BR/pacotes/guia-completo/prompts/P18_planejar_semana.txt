@@ -1,0 +1,11 @@
+Objetivo: Me ajude a planejar minha semana de trabalho.
+Contexto: Minha lista de tarefas da próxima semana está anexada, com estimativas de tempo, compromissos com hora marcada e prazos. Trabalho das 9h às 18h, de segunda a sexta, com almoço das 12h às 13h.
+Requisitos:
+- Faça um plano dia a dia (segunda a sexta) com blocos de horário.
+- Coloque primeiro os compromissos com hora marcada e os prazos que não podem atrasar.
+- Deixe pelo menos 30 minutos livres toda tarde para imprevistos.
+- Se não couber tudo, me diga o que não coube. Não espreme.
+Restrições:
+- Não mude meus compromissos de horário.
+- Não mude minhas estimativas de tempo.
+Resultado esperado: Uma tabela pequena por dia (Horário, Tarefa) e, depois, duas listas curtas: "Não coube" e "Para confirmar".

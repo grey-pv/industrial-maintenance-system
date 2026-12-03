@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>AI at Work: O guia do dia a dia</title>
+<meta name="author" content="[AUTOR: nome do autor]">
+<meta name="description" content="Material educativo">
+<meta name="keywords" content="IA, inteligência artificial, escritório, prompts, planilhas, e-mail, edição em português">
+<meta name="generator" content="AI at Work build (WeasyPrint) · edição pt-BR">
+<meta name="dcterms.created" content="2026-12-03">
+</head>
+<body class="book-pb" data-book="AI at Work: O guia do dia a dia">
+
+<!-- ================= CAPA ================= -->
+<div class="cover dark">
+  <svg class="art art-screen" viewBox="0 0 612 792" width="612pt" height="792pt">
+    <circle cx="560" cy="150" r="235" fill="var(--primary-mid)" opacity="0.55"/>
+    <circle cx="555" cy="95" r="178" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.8"/>
+    <g fill="var(--accent)" opacity="0.75">
+      <circle cx="69" cy="301" r="1.6"/><circle cx="89" cy="301" r="1.6"/><circle cx="109" cy="301" r="1.6"/><circle cx="129" cy="301" r="1.6"/><circle cx="149" cy="301" r="1.6"/>
+      <circle cx="69" cy="321" r="1.6"/><circle cx="89" cy="321" r="1.6"/><circle cx="109" cy="321" r="1.6"/><circle cx="129" cy="321" r="1.6"/><circle cx="149" cy="321" r="1.6"/>
+      <circle cx="69" cy="341" r="1.6"/><circle cx="89" cy="341" r="1.6"/><circle cx="109" cy="341" r="1.6"/><circle cx="129" cy="341" r="1.6"/><circle cx="149" cy="341" r="1.6"/>
+    </g>
+    <rect x="292" y="99" width="239" height="65" rx="12" fill="var(--primary-mid)"/>
+    <rect x="312" y="119" width="110" height="7" rx="3.5" fill="var(--on-dark)"/><rect x="312" y="136" width="170" height="7" rx="3.5" fill="var(--cool-1)"/>
+    <rect x="332" y="182" width="238" height="65" rx="12" fill="var(--accent)"/>
+    <rect x="352" y="204" width="150" height="8" rx="4" fill="var(--primary-deep)"/><rect x="352" y="221" width="96" height="7" rx="3.5" fill="var(--primary-deep)" opacity="0.45"/>
+    <circle cx="301" cy="215" r="16" fill="none" stroke="var(--accent)" stroke-width="2.4"/>
+    <path d="M293.5 215.5l5.5 5.5 9.5-10.5" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="292" y="266" width="239" height="65" rx="12" fill="var(--primary-mid)"/>
+    <rect x="312" y="287" width="180" height="7" rx="3.5" fill="var(--on-dark)"/><rect x="312" y="304" width="110" height="7" rx="3.5" fill="var(--cool-1)"/>
+  </svg>
+  <svg class="art art-print" style="display:none" viewBox="0 0 612 792" width="612pt" height="792pt">
+    <g fill="var(--cool-1)">
+      <circle cx="69" cy="301" r="1.6"/><circle cx="89" cy="301" r="1.6"/><circle cx="109" cy="301" r="1.6"/><circle cx="129" cy="301" r="1.6"/><circle cx="149" cy="301" r="1.6"/>
+      <circle cx="69" cy="321" r="1.6"/><circle cx="89" cy="321" r="1.6"/><circle cx="109" cy="321" r="1.6"/><circle cx="129" cy="321" r="1.6"/><circle cx="149" cy="321" r="1.6"/>
+      <circle cx="69" cy="341" r="1.6"/><circle cx="89" cy="341" r="1.6"/><circle cx="109" cy="341" r="1.6"/><circle cx="129" cy="341" r="1.6"/><circle cx="149" cy="341" r="1.6"/>
+    </g>
+    <rect x="292" y="99" width="239" height="65" rx="12" fill="var(--white)" stroke="var(--primary)" stroke-width="2"/>
+    <rect x="312" y="119" width="110" height="7" rx="3.5" fill="var(--primary)"/><rect x="312" y="136" width="170" height="7" rx="3.5" fill="var(--cool-1)"/>
+    <rect x="332" y="182" width="238" height="65" rx="12" fill="var(--accent)"/>
+    <rect x="352" y="204" width="150" height="8" rx="4" fill="var(--primary-deep)"/><rect x="352" y="221" width="96" height="7" rx="3.5" fill="var(--primary-deep)" opacity="0.45"/>
+    <circle cx="301" cy="215" r="16" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+    <path d="M293.5 215.5l5.5 5.5 9.5-10.5" fill="none" stroke="var(--primary)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="292" y="266" width="239" height="65" rx="12" fill="var(--white)" stroke="var(--primary)" stroke-width="2"/>
+    <rect x="312" y="287" width="180" height="7" rx="3.5" fill="var(--primary)"/><rect x="312" y="304" width="110" height="7" rx="3.5" fill="var(--cool-1)"/>
+  </svg>
+  <div class="brand">AI AT WORK</div>
+  <div class="seal" aria-label="Edição em português"><div class="in"></div><span class="t1">EDIÇÃO EM</span><span class="t2">português</span><span class="t3">PT-BR</span></div>
+  <div class="block">
+    <div class="bar"></div>
+    <span class="badge">Edição completa</span>
+    <h1>AI at Work:<br>O guia do<br>dia a dia</h1>
+    <p class="sub">21 prompts prontos para e-mails, documentos, planilhas, notas fiscais e reuniões, cada um com um exemplo de resposta e um jeito de conferir.</p>
+  </div>
+  <div class="foot"><span>Para o trabalho de escritório. Sem programação. Arquivos de prática incluídos.</span><span>[AUTOR: nome do autor]</span></div>
+</div>
+
+<!-- ================= SUMÁRIO ================= -->
+<div class="toc-page">
+  <h2>Sumário</h2>
+  <table class="toc">
+    <tr><td class="n">0</td><td class="t">O essencial em duas páginas</td><td class="pg"><a href="#c0"></a></td></tr>
+    <tr class="part"><td colspan="3">Parte 1 · Tarefas por área</td></tr>
+    <tr><td class="n">1</td><td class="t">E-mails e mensagens</td><td class="pg"><a href="#c1"></a></td></tr>
+    <tr><td class="n">2</td><td class="t">Documentos e relatórios</td><td class="pg"><a href="#c2"></a></td></tr>
+    <tr><td class="n">3</td><td class="t">Planilhas</td><td class="pg"><a href="#c3"></a></td></tr>
+    <tr><td class="n">4</td><td class="t">De PDF para tabela</td><td class="pg"><a href="#c4"></a></td></tr>
+    <tr><td class="n">5</td><td class="t">Reuniões e planejamento</td><td class="pg"><a href="#c5"></a></td></tr>
+    <tr class="part"><td colspan="3">Parte 2 · Bons hábitos</td></tr>
+    <tr><td class="n">6</td><td class="t">Usar a IA com segurança</td><td class="pg"><a href="#c6"></a></td></tr>
+    <tr><td class="n">7</td><td class="t">Monte sua biblioteca de prompts</td><td class="pg"><a href="#c7"></a></td></tr>
+    <tr class="part"><td colspan="3">Apêndices</td></tr>
+    <tr><td class="n">A</td><td class="t">Biblioteca de prompts</td><td class="pg"><a href="#ca"></a></td></tr>
+    <tr><td class="n">B</td><td class="t">Glossário</td><td class="pg"><a href="#cb"></a></td></tr>
+    <tr><td class="n">C</td><td class="t">Quando algo dá errado</td><td class="pg"><a href="#cc"></a></td></tr>
+    <tr><td class="n"></td><td class="t">Licença, reembolso, aviso legal e contato</td><td class="pg"><a href="#legal"></a></td></tr>
+  </table>
+</div>
+
+<!-- ================= COMO USAR ================= -->
+<div class="run-set" data-run=""></div>
+<h2 class="h-plain">Como usar este guia</h2>
+<p>Todas as tarefas seguem o mesmo roteiro, então você sempre sabe onde procurar:</p>
+<table class="grid">
+  <tr><th>Parte</th><th>O que ela traz</th></tr>
+  <tr><td class="k">O problema</td><td>A situação do dia a dia, em poucas linhas.</td></tr>
+  <tr><td class="k">Experimente</td><td>O prompt exato para copiar e o arquivo de prática que você deve anexar.</td></tr>
+  <tr><td class="k">Exemplo de resposta</td><td>Um trecho do que o assistente escreveu no nosso teste.</td></tr>
+  <tr><td class="k">Confira</td><td>O que comparar, linha por linha, antes de usar a resposta.</td></tr>
+  <tr><td class="k">Erro comum</td><td>O erro que as pessoas (e os assistentes) mais cometem nessa tarefa.</td></tr>
+</table>
+<p>Você não precisa ler em ordem. Leia o Capítulo 0 primeiro e depois vá direto para a área de que precisa hoje.</p>
+
+<div class="note">
+  <p><b>Arquivos de prática.</b> Tudo o que você precisa está em <i>AI_at_Work_Pacote_PT-BR.zip</i>: uma pasta <i>prompts</i>, com um arquivo de texto por prompt (numerados como neste guia), e uma pasta <i>arquivos_de_pratica</i>. Todas as pessoas, empresas e números dos arquivos de prática são inventados. A maioria das tarefas usa a mesma empresa fictícia, uma pequena gráfica chamada Gráfica Beira-Rio.</p>
+  <p><b>Copiar os prompts.</b> Ao copiar de um PDF, as linhas podem quebrar em lugares estranhos. Para copiar sem erro, abra o arquivo .txt correspondente na pasta <i>prompts</i>, selecione tudo (Ctrl+A) e copie (Ctrl+C).</p>
+  <p><b>Qual assistente.</b> Os exemplos usam o Claude (claude.ai) no plano gratuito, e todos os prompts deste guia foram conferidos com o Claude. Outros assistentes, como o ChatGPT e o Gemini, funcionam de forma parecida, mas não testamos estes prompts neles. Este guia é independente e não tem ligação nem aval da Anthropic, da OpenAI ou do Google.</p>
+  <p><b>As respostas variam.</b> Um assistente de IA não repete as mesmas palavras. A sua resposta vai ser diferente do exemplo. Use a lista Confira para avaliar a resposta, não as palavras.</p>
+  <p><b>Planos e limites mudam.</b> Não informamos preços nem limites de mensagens de nenhum assistente; consulte as páginas do próprio serviço.</p>
+</div>
+
+<!-- ================= CAPÍTULO 0 ================= -->
+<chapter id="c0" num="0" kicker="Comece aqui" title="O essencial em duas páginas" lead="Tudo o que você precisa do básico, para este guia funcionar sozinho."/>
+
+<p>Um <b>assistente de IA</b> (IA quer dizer inteligência artificial) é um site em que você escreve uma mensagem e um programa escreve a resposta. Essa mensagem que você escreve se chama <b>prompt</b>. O assistente é bom para escrever rascunhos, reescrever, resumir, organizar e explicar textos. Ele não é uma fonte de verdade: <b>pode parecer seguro e mesmo assim estar errado.</b> Uma resposta que parece verdadeira, mas foi inventada, se chama <b>alucinação</b>.</p>
+
+<h2>Para começar</h2>
+<ol class="num">
+  <li>No navegador de internet, entre em <b>claude.ai</b> e crie uma conta com seu e-mail (ou com uma conta que o site oferecer, como a do Google). Confirme seu e-mail se o site pedir.</li>
+  <li>Escreva na caixa de mensagem grande. Segure <b>Shift</b> e aperte <b>Enter</b> para pular linha; aperte <b>Enter</b> para enviar.</li>
+  <li>Para anexar um arquivo, clique no clipe ou no botão <b>+</b> ao lado da caixa de mensagem, escolha o arquivo e clique em <b>Abrir</b>.</li>
+  <li>Clique em <b>Novo chat</b> (ou <b>Nova conversa</b>) sempre que começar uma tarefa diferente.</li>
+</ol>
+
+<h2>O pedido em 5 partes</h2>
+<table class="recipe">
+  <tr><td class="k">1 Objetivo</td><td class="v">O que você quer que seja feito, em uma frase.</td></tr>
+  <tr><td class="k">2 Contexto</td><td class="v">A situação, para quem é, o que vai anexado.</td></tr>
+  <tr><td class="k">3 Requisitos</td><td class="v">O que a resposta precisa ter ou fazer.</td></tr>
+  <tr><td class="k">4 Restrições</td><td class="v">O que ela não pode fazer: nada de chutar, nada de prometer, limite de palavras.</td></tr>
+  <tr><td class="k">5 Resultado esperado</td><td class="v">O formato da resposta: um e-mail, uma lista, uma tabela.</td></tr>
+</table>
+<p>Trabalhe em ciclo: <b>Peça</b> com as 5 partes, <b>Leia</b> a resposta inteira, <b>Confira</b> com seus arquivos e <b>Ajuste</b> pedindo mudanças. A decisão é sua na hora de conferir.</p>
+
+<watch label="Nunca cole numa conversa">
+<p>Dados pessoais (CPF, RG, data de nascimento, informações de saúde ou bancárias), senhas, cadastros de clientes e documentos internos da empresa. Siga a política de IA da sua empresa e a LGPD; se uma ferramenta não for aprovada, não use essa ferramenta com dados de trabalho. Pratique com os arquivos inventados do pacote.</p>
+</watch>
+
+<h2>Confira antes de confiar</h2>
+<div class="check" style="background:none;border:none;padding:0;margin:6pt 0 0">
+<ul style="columns:2;column-gap:20pt">
+  <li><b>Números:</b> compare com a fonte e refaça as contas.</li>
+  <li><b>Nomes:</b> grafia e lugar certo.</li>
+  <li><b>Datas:</b> data e dia da semana batem com o calendário.</li>
+  <li><b>Fatos e fontes:</b> o que não veio do seu arquivo precisa ser confirmado ou retirado.</li>
+  <li><b>Promessas:</b> só o que você tem autorização para oferecer.</li>
+  <li><b>Tom:</b> leia em voz alta.</li>
+</ul>
+</div>
+
+<!-- ================= CAPÍTULO 1 ================= -->
+<chapter id="c1" num="1" kicker="Capítulo 1" title="E-mails e mensagens" lead="Responder, cobrar um pagamento, dizer não, pôr em dia uma conversa longa e traduzir sem perder o tom."/>
+
+<p>É no e-mail que a maioria das pessoas mais economiza tempo com IA. O que faz diferença é entregar ao assistente as <i>suas</i> informações, para ele não preencher as lacunas com as dele.</p>
+
+<task id="t11" label="Tarefa 1.1" title="Responder às perguntas de uma cliente"/>
+<p class="problem"><b>O problema.</b> Uma cliente faz duas perguntas: dá para reimprimir até uma certa data, e existe um papel mais grosso? Você sabe as respostas, mas escrever uma resposta clara e simpática toma tempo.</p>
+
+<tryit id="P01" file="P01_responder_cliente.txt" attach="01_pergunta_cliente.txt|01_minhas_informacoes.txt">
+Objetivo: Escreva uma resposta para o e-mail da cliente que anexei.
+Contexto: Trabalho numa gráfica. A cliente fez duas perguntas. As minhas informações estão no segundo arquivo anexado.
+Requisitos:
+- Responda às duas perguntas de forma direta, na mesma ordem em que ela perguntou.
+- Inclua a data limite para ela aprovar a prova e os dois preços.
+- Simpática e profissional. No máximo 150 palavras.
+Restrições:
+- Use apenas as informações do meu arquivo. Não invente nomes de papel, preços nem datas.
+Resultado esperado: O texto do e-mail com uma linha de assunto, pronto para colar.
+</tryit>
+
+<answer>
+<p>Olá, Juliana,</p>
+<p>Obrigada pelo contato. Vamos fazer a reimpressão com prazer.</p>
+<p>1. Prazo: sim, conseguimos entregar os 500 folders de 3 dobras até quinta-feira, 19/11, desde que você aprove a prova até quinta-feira, 12/11. Nosso prazo normal é de 5 dias úteis a partir da aprovação da prova.</p>
+<p>2. Papel: da última vez usamos couché brilho 115 g/m². Se quiser um papel mais grosso, podemos imprimir em couché brilho 170 g/m². Valores para 500 unidades:<br>- Mesmo papel de março (couché brilho 115 g/m²): R$ 690,00<br>- Mais grosso, couché brilho 170 g/m²: R$ 845,00</p>
+<p>É só me dizer qual papel você prefere que a gente já começa.</p>
+</answer>
+
+<duo>
+<check>
+  <li>As duas perguntas foram respondidas, na ordem dela.</li>
+  <li>A data de aprovação e a de entrega batem com seu arquivo, e cada dia da semana bate com o calendário.</li>
+  <li>Os dois preços (R$ 690,00 e R$ 845,00) estão exatos e no papel certo.</li>
+</check>
+<mistake><p>Não entregar suas informações. Sem o segundo arquivo, o assistente pode inventar nomes de papel, preços ou prazos que parecem verdadeiros.</p></mistake>
+</duo>
+
+<task id="t12" label="Tarefa 1.2" title="Cobrar um pagamento atrasado, com educação"/>
+<p class="problem"><b>O problema.</b> Um cliente bom e antigo não pagou uma fatura e não respondeu ao primeiro lembrete. Você precisa ser claro sem estragar a relação.</p>
+
+<tryit id="P02" file="P02_cobranca_educada.txt" attach="02_dados_fatura_atrasada.txt">
+Objetivo: Escreva um segundo lembrete, educado, sobre uma fatura vencida.
+Contexto: As informações estão no arquivo anexado. É um cliente bom e antigo, e quero manter a relação.
+Requisitos:
+- Mencione o número da fatura, o valor e a data de vencimento original.
+- Diga como ele pode pagar.
+- Peça que ele responda se houver algum problema com a fatura.
+- Cordial, mas claro. No máximo 140 palavras.
+Restrições:
+- Sem ameaças, sem multa ou juros, sem linguagem jurídica.
+- Não chute nenhuma informação que não esteja no arquivo.
+Resultado esperado: Só a linha de assunto e o texto do e-mail.
+</tryit>
+
+<answer>
+<p>Olá, Marcos,</p>
+<p>Espero que esteja tudo bem por aí na Belo &amp; Ruiz Paisagismo. Estou retomando minha mensagem de 03/11 sobre a fatura GB-2291, de R$ 3.480,00 (2.000 panfletos e 1.000 cartões de visita), que venceu em 30/10.</p>
+<p>Sei que atraso não é comum com vocês, então pode ter sido só um descuido. O pagamento pode ser feito por Pix, boleto (posso mandar a segunda via) ou transferência bancária.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Número da fatura, valor e vencimento batem exatamente com seus registros.</li>
+  <li>As formas de pagamento são as que você aceita de verdade.</li>
+  <li>Não entrou multa, juros, ameaça nem linguagem jurídica.</li>
+</check>
+<mistake><p>Deixar o assistente acrescentar consequências (“será cobrada multa de 2%”) que não estão no seu contrato. A linha de restrições evita isso; mantenha.</p></mistake>
+</duo>
+
+<task id="t13" label="Tarefa 1.3" title="Dizer não, com gentileza"/>
+<p class="problem"><b>O problema.</b> Um cliente pede um serviço urgente que você não consegue fazer. Você quer recusar com clareza, manter o cliente e indicar um caminho útil.</p>
+
+<tryit id="P03" file="P03_recusar_pedido.txt" attach="03_pedido_para_recusar.txt">
+Objetivo: Me ajude a dizer não ao pedido de um cliente, com gentileza.
+Contexto: O e-mail do cliente e as minhas anotações estão no arquivo anexado. Não consigo fazer o serviço, mas quero manter esse cliente.
+Requisitos:
+- Diga não com clareza nas duas primeiras frases, com o motivo real.
+- Indique a outra gráfica das minhas anotações, sem prometer nada em nome dela.
+- Diga com quanta antecedência precisamos ser avisados da próxima vez.
+- No máximo 130 palavras.
+Restrições:
+- Não peça desculpas mais de uma vez.
+- Não invente detalhes sobre a outra gráfica.
+Resultado esperado: Só o texto do e-mail.
+</tryit>
+
+<answer>
+<p>Olá, Tomás,</p>
+<p>Obrigada por lembrar da gente. Infelizmente, não vamos conseguir imprimir os banners para a feira de domingo, porque nossa impressora de grandes formatos está no conserto até a próxima quarta-feira.</p>
+<p>Para este trabalho, você pode tentar a Rua Direita Comunicação Visual. É uma empresa em que confio para banners grandes, mas não sei os preços nem se eles conseguem atender com urgência no fim de semana, então o melhor é falar direto com eles.</p>
+<p>Nos próximos pedidos de banner, peço que nos avise com pelo menos 5 dias úteis de antecedência, para deixarmos tudo pronto no prazo.</p>
+<p>Boa feira, e conte com a gente no próximo projeto.</p>
+</answer>
+
+<duo>
+<check>
+  <li>O “não” está nas duas primeiras frases, com o motivo real.</li>
+  <li>Nada foi prometido em nome da outra gráfica.</li>
+  <li>O prazo de aviso (5 dias úteis) está certo.</li>
+</check>
+<mistake><p>Um “não” escondido debaixo de três pedidos de desculpa. Se o rascunho ficar vago, responda: <i>“Deixe o não mais claro já na primeira frase.”</i></p></mistake>
+</duo>
+
+<task id="t14" label="Tarefa 1.4" title="Pôr em dia uma conversa longa"/>
+<p class="problem"><b>O problema.</b> Você estava fora. Oito mensagens sobre um projeto estão esperando, e você tem uma ligação daqui a dez minutos.</p>
+
+<tryit id="P04" file="P04_resumir_conversa.txt" attach="04_conversa_longa.txt">
+Objetivo: Resuma a conversa longa por e-mail que anexei.
+Contexto: Eu estava fora e preciso me atualizar rápido antes de uma ligação.
+Requisitos:
+- Comece com um resumo de 2 frases sobre a situação atual.
+- Depois, liste as decisões que foram tomadas, com quem tomou cada uma.
+- Depois, liste o que continua pendente (ainda não feito ou ainda sem resposta), com nomes e datas.
+- Use só o que está na conversa.
+Restrições:
+- Se duas mensagens se contradisserem, mostre a mais recente e mencione a mudança.
+- Não dê conselhos.
+Resultado esperado: Três seções curtas com os títulos: "Situação atual", "Decisões", "Pendências".
+</tryit>
+
+<p class="tip">Dica: para entregar uma conversa ao assistente, encaminhe os e-mails para você mesmo, copie o texto para um arquivo ou direto no chat e tire antes tudo o que for confidencial. Vale o mesmo para uma conversa de WhatsApp: no celular, use <b>Mais &gt; Exportar conversa</b>, sem mídia.</p>
+
+<answer>
+<p><b>Situação atual</b><br>O catálogo de fim de ano do Garden Center Folha Verde (24 páginas, 3.000 exemplares, entrega em 01/12) está liberado para começar: as fotos novas chegaram e a fatura em atraso foi paga. O principal ponto pendente é a aprovação da cor da capa pela Raquel, que ela disse que vai dar até sexta-feira, 06/11.</p>
+<p class="gap">[...]</p>
+<p><b>Decisões</b><br>- Helena Duarte: a capa vai usar uma mistura de tinta padrão bem parecida com a cor original, e o Folha Verde recebe antes uma prova impressa para aprovar. (03/11)<br>- Sérgio Teixeira: os 3.000 exemplares só seriam impressos depois que o Folha Verde pagasse a fatura de R$ 6.540,00. (03/11)<br>&#160;&#160;- Mudança: em 04/11, o Sérgio avisou que o pagamento caiu, então o trabalho está liberado.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Cada decisão está ligada à pessoa certa. Encontre cada uma na conversa.</li>
+  <li>Cada pendência tem a data mais recente (as datas costumam mudar ao longo da conversa).</li>
+  <li>Nada que aparece como decidido continua, na verdade, em aberto.</li>
+</check>
+<mistake><p>Confiar no resumo de uma versão antiga. Se chegarem mensagens novas, comece de novo com a conversa completa e atualizada.</p></mistake>
+</duo>
+
+<task id="t15" label="Tarefa 1.5" title="Traduzir sem perder o tom"/>
+<p class="problem"><b>O problema.</b> Uma cliente argentina prefere receber mensagens em espanhol. Você quer que sua mensagem, cordial e educada, continue cordial e educada na língua dela.</p>
+
+<tryit id="P05" file="P05_traduzir_mantendo_tom.txt" attach="05_mensagem_para_traduzir.txt">
+Objetivo: Traduza para o espanhol a mensagem anexada.
+Contexto: A leitora é dona de uma pequena padaria. A língua materna dela é o espanhol (ela é argentina).
+Requisitos:
+- Mantenha o mesmo tom cordial e educado.
+- Use o tratamento formal "usted".
+- Mantenha todos os nomes e números exatamente como estão.
+- Onde a mensagem pede para responder "aprovado", diga que ela pode responder "aprobado".
+- Não mude nenhuma informação.
+Restrições:
+- Não acrescente frases novas.
+Resultado esperado: Só o texto em espanhol. Depois, separado, uma lista curta das expressões em que você precisou escolher entre dois sentidos.
+</tryit>
+
+<answer>
+<p>Hola, Sra. Herrera:</p>
+<p>Gracias por su pedido de 1.000 menús. Buenas noticias: sus pruebas de impresión ya están listas. Por favor, revíselas con atención, sobre todo los precios y su número de teléfono, y responda “aprobado” si todo está correcto. Una vez que usted las apruebe, los imprimiremos y se los entregaremos en un plazo de 4 días hábiles.</p>
+<p class="gap">[...]</p>
+<p>- “prova”: traduzi como “pruebas de impresión”. Em alguns países também se diz “muestra” ou “prueba de color”.<br>- “cardápio”: usei “menú”. Na Argentina também se usa “carta”; escolha a palavra que ela usa no dia a dia.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Todos os nomes e números continuam iguais: quantidade, prazo, valores em R$ e datas.</li>
+  <li>Leia a lista de “escolhas”. Cada item é um ponto que alguém fluente em espanhol deve olhar.</li>
+  <li>Em qualquer coisa importante (preços, contratos), peça para alguém fluente ler antes de enviar.</li>
+</check>
+<mistake><p>Enviar uma tradução que você não consegue ler, sem ninguém conferir. Se puder, peça ao assistente, numa conversa nova, para traduzir o espanhol de volta para o português e compare com o original.</p></mistake>
+</duo>
+
+<!-- ================= CAPÍTULO 2 ================= -->
+<chapter id="c2" num="2" kicker="Capítulo 2" title="Documentos e relatórios" lead="Resumir, tirar as ações, reescrever para outro leitor e transformar anotações num rascunho."/>
+
+<p>As Tarefas 2.1 a 2.3 usam o mesmo arquivo de prática: uma revisão trimestral do atendimento, com três páginas. Usar um documento só para três trabalhos mostra o quanto o pedido muda a resposta.</p>
+
+<task id="t21" label="Tarefa 2.1" title="Resumir um relatório para quem tem pouco tempo"/>
+<p class="problem"><b>O problema.</b> A dona da gráfica tem cinco minutos. Ela precisa da conclusão principal e dos números-chave, não de três páginas.</p>
+
+<tryit id="P06" file="P06_resumir_relatorio.txt" attach="06_relatorio_trimestral.txt">
+Objetivo: Resuma o relatório trimestral anexado para uma leitora com pouco tempo.
+Contexto: A leitora é a dona da empresa. Ela tem cinco minutos.
+Requisitos:
+- Comece com uma frase: a conclusão mais importante.
+- Depois, 5 tópicos com os fatos principais. Mantenha os números exatamente como estão escritos.
+- Termine com uma linha dizendo qual número o relatório manda acompanhar no próximo trimestre.
+Restrições:
+- Use só informações do relatório. Nenhum conselho seu.
+- No máximo 200 palavras no total.
+Resultado esperado: Só o resumo.
+</tryit>
+
+<answer>
+<p>Provas atrasadas ou confusas foram o maior problema do trimestre: 9 pedidos foram reimpressos por causa de erros na prova aprovada, e a gráfica pagou 6 dessas reimpressões, a um custo total de R$ 4.380,00.</p>
+<p>- Os pedidos cresceram: 412 pedidos concluídos, contra 371 no trimestre anterior, a maioria de pequenas empresas pedindo cartões de visita, panfletos e cardápios.<br>- A qualidade é o ponto forte: 96 clientes responderam à pesquisa (cerca de 23% dos pedidos), e 61 dos 96 citaram a qualidade da impressão como ponto forte.<br>- Ligações sobre status tomam tempo da equipe: o balcão registrou 143 ligações de “meu pedido está pronto?”, de cerca de 4 minutos cada.<br>- Reclamações do estacionamento: 11 clientes reclamaram do estacionamento. São 6 vagas, muitas vezes ocupadas por clientes da cafeteria ao lado.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Encontre cada número no relatório. Mesmo número, mesmo sentido? (“9 reimpressões” e “6 pagas por nós” são coisas diferentes.)</li>
+  <li>A “conclusão mais importante” é mesmo o que o relatório destaca?</li>
+  <li>Conte as palavras, se o limite for importante.</li>
+</check>
+<mistake><p>Números que escorregam: um total vira média sem ninguém perceber, ou “cerca de 23%” vira “23%”. Confira sempre os números com a fonte.</p></mistake>
+</duo>
+
+<task id="t22" label="Tarefa 2.2" title="Tirar todos os itens de ação"/>
+<p class="problem"><b>O problema.</b> O relatório esconde cinco recomendações e vários compromissos menores no meio do texto. Você precisa de uma lista que dê para acompanhar.</p>
+
+<tryit id="P07" file="P07_itens_de_acao.txt" attach="06_relatorio_trimestral.txt">
+Objetivo: Tire todos os itens de ação do relatório anexado.
+Contexto: Preciso acompanhar quem está fazendo o quê, e até quando.
+Requisitos:
+- Faça uma tabela com estas colunas: Ação, Responsável, Prazo, Observações.
+- Uma linha por ação. Inclua todas as ações que o relatório atribui a alguém, mesmo as pequenas.
+- Copie nomes e datas exatamente. Se não houver responsável ou prazo, escreva "não informado".
+Restrições:
+- Não invente responsáveis nem prazos.
+- Não inclua o que for só problema ou ideia, sem ação.
+Resultado esperado: A tabela e, depois, uma linha dizendo quantas ações você encontrou.
+</tryit>
+
+<answer>
+<table>
+  <tr><th>#</th><th>Ação</th><th>Responsável</th><th>Prazo</th><th>Observações</th></tr>
+  <tr><td>1</td><td>Criar um checklist de uma página que acompanhe toda prova (nomes, telefones, preços, datas, grafia)</td><td>Helena Duarte (Produção)</td><td>30/10</td><td>Recomendação A. Para reduzir as reimpressões causadas por erros nas provas aprovadas.</td></tr>
+  <tr><td>2</td><td>Configurar o aviso automático de “pedido pronto” por e-mail no sistema de pedidos, testar com cinco pedidos e depois ligar para todos</td><td>Jorge Lima</td><td>13/11</td><td>Recomendação B. O recurso já existe no sistema, mas nunca foi configurado.</td></tr>
+</table>
+<p class="gap">[...]</p>
+<p>Encontrei 8 itens de ação.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Procure no relatório por “vai” e “até”: cada ocorrência deve estar na tabela.</li>
+  <li>Responsáveis e datas foram copiados, não adivinhados. “Não informado” é um bom sinal, não uma falha.</li>
+  <li>Cuidado com responsáveis deduzidos, como uma placa que ninguém ficou encarregado de fazer.</li>
+</check>
+<mistake><p>Aceitar um prazo “provável” como se fosse real. Se o relatório diz que algo deve sair “provavelmente em novembro”, o certo é “não informado”. Mantenha assim até alguém confirmar.</p></mistake>
+</duo>
+
+<task id="t23" label="Tarefa 2.3" title="Reescrever para outro público"/>
+<p class="problem"><b>O problema.</b> Você quer contar aos clientes, no informativo da gráfica, o que ouviu deles e o que vai mudar, sem divulgar números internos nem nomes de funcionários.</p>
+
+<tryit id="P08" file="P08_reescrever_para_publico.txt" attach="06_relatorio_trimestral.txt">
+Objetivo: Reescreva parte do relatório anexado para outro público.
+Contexto: O relatório foi escrito para a dona e a equipe. Quero compartilhar com nossos clientes a seção "Do que os clientes não gostaram" e as melhorias que planejamos, num texto curto para o nosso informativo.
+Requisitos:
+- Simpático, honesto e curto: cerca de 150 palavras.
+- Diga o que ouvimos e o que estamos mudando.
+- Escreva para clientes, não para a equipe.
+Restrições:
+- Não inclua números internos (custos, quantidade de reimpressões, quantidade de ligações).
+- Não inclua nomes de funcionários.
+- Não prometa datas que não estão no relatório. Pode dizer "em breve" ou "ainda este ano".
+Resultado esperado: Um título e o texto para o informativo.
+</tryit>
+
+<answer>
+<p><b>Nós ouvimos você: veja o que vai mudar</b></p>
+<p>Obrigado a todos que responderam à nossa pesquisa ou deram sua opinião por telefone. Vocês contaram do que gostam, como a qualidade da impressão e ter uma pessoa de verdade atendendo o telefone. E também foram sinceros sobre o que precisa melhorar. Veja o que ouvimos e o que estamos fazendo.</p>
+<p><b>Provas atrasadas ou confusas.</b> Antes de imprimir, mandamos uma prova para você aprovar. Alguns de vocês disseram que a prova chegou tarde ou que não ficou claro o que conferir. Em breve, toda prova virá com uma lista simples de conferência (nomes, telefones, preços, datas e grafia), para nada passar despercebido.</p>
+<p><b>Não saber quando o pedido fica pronto.</b> Você não deveria precisar ligar para saber. Em breve, você vai receber um e-mail automático assim que o pedido estiver pronto para retirada. Também estamos estudando avisar pelo WhatsApp.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Nenhum custo, contagem ou nome de funcionário vazou para a versão dos clientes.</li>
+  <li>Toda mudança anunciada está mesmo planejada. Nada que o relatório só “estuda” virou promessa.</li>
+  <li>Antes de publicar, confirme que as mudanças já começaram.</li>
+</check>
+<mistake><p>Prometer demais. Textos reescritos para clientes tendem a soar mais certos do que o original. Compare cada promessa com o relatório.</p></mistake>
+</duo>
+
+<task id="t24" label="Tarefa 2.4" title="Transformar anotações num rascunho de relatório"/>
+<p class="problem"><b>O problema.</b> Você fez um teste de quatro semanas com um novo fornecedor de papel. Suas anotações estão completas, mas bagunçadas, e a dona quer um relatório curto até segunda-feira.</p>
+
+<tryit id="P09" file="P09_relatorio_a_partir_de_anotacoes.txt" attach="09_anotacoes_relatorio.txt">
+Objetivo: Transforme minhas anotações num rascunho curto de relatório.
+Contexto: As anotações (anexadas) são sobre um teste de 4 semanas com um novo fornecedor de papel. O relatório é para a dona da nossa gráfica.
+Requisitos:
+- Seções: Objetivo, O que testamos, Resultados, Dúvidas em aberto, Recomendação.
+- Em "Recomendação", use só o que minhas anotações dizem que a equipe recomenda.
+- Mantenha todos os números exatamente como estão nas anotações. Mostre qualquer conta que você fizer.
+- Cerca de uma página.
+Restrições:
+- Não acrescente fatos, preços nem opiniões que não estejam nas anotações.
+- Marque com [CONFERIR] tudo sobre o que você tiver dúvida.
+Resultado esperado: O rascunho do relatório, com títulos.
+</tryit>
+
+<answer>
+<p><b>Preço (couché brilho 115 g/m²)</b><br>- Litoral: R$ 312,00 por caixa. Mantiqueira: R$ 338,00 por caixa.<br>- Economia estimada: cerca de R$ 780,00 por mês.<br>&#160;&#160;- Conta: R$ 338,00 − R$ 312,00 = R$ 26,00 de economia por caixa × cerca de 30 caixas por mês = R$ 780,00 por mês<br>&#160;&#160;- É uma estimativa, porque o consumo é de cerca de 30 caixas por mês, não um número exato.</p>
+<p class="gap">[...]</p>
+<p><b>Recomendação</b><br>A Helena e o Jorge recomendam continuar o teste por mais 2 meses antes de trocar de vez para a Litoral.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Refaça cada conta você mesmo (R$ 338 − R$ 312 = R$ 26; R$ 26 × 30 = R$ 780).</li>
+  <li>A recomendação é da sua equipe, não do assistente.</li>
+  <li>Olhe cada marca [CONFERIR] e resolva antes de enviar.</li>
+</check>
+<mistake><p>Um rascunho bem escrito pode fazer uma conclusão fraca parecer forte. Se as anotações dizem “continuar testando”, o relatório não pode dizer “trocar agora”.</p></mistake>
+</duo>
+
+<!-- ================= CAPÍTULO 3 ================= -->
+<chapter id="c3" num="3" kicker="Capítulo 3" title="Planilhas" lead="Entender uma fórmula, criar uma a partir de uma frase, organizar dados bagunçados e fazer uma análise rápida."/>
+
+<p>Uma <b>fórmula</b> é uma instrução numa célula que começa com “=” e calcula alguma coisa. Uma <b>célula</b> é um quadradinho da planilha, identificado pela letra da coluna e pelo número da linha, como D2. Tudo neste capítulo funciona no Microsoft Excel e no Planilhas Google configurados em português, a não ser quando avisarmos.</p>
+
+<table class="grid">
+  <tr><th style="width:27%">Assunto</th><th>Excel</th><th style="width:31%">Planilhas Google</th></tr>
+  <tr><td class="k">SE, E, HOJE, SOMA, PROCV</td><td colspan="2">Mesmos nomes e mesmos resultados nos dois, com o programa em português.</td></tr>
+  <tr><td class="k">Separador entre as partes</td><td colspan="2">Ponto e vírgula (;), como em <code>=SE(A2&gt;10;"Sim";"Não")</code>. Os números usam vírgula decimal: 0,9.</td></tr>
+  <tr><td class="k">Copiar uma fórmula para baixo</td><td colspan="2">Arraste ou dê dois cliques no quadradinho do canto inferior direito da célula (a alça de preenchimento).</td></tr>
+  <tr><td class="k">Abrir um arquivo CSV</td><td>Dois cliques no arquivo, ou Dados &gt; Obter Dados &gt; De Texto/CSV.</td><td>Arquivo &gt; Importar &gt; Fazer upload.</td></tr>
+</table>
+
+<task id="t31" label="Tarefa 3.1" title="Explicar uma fórmula em palavras simples"/>
+<p class="problem"><b>O problema.</b> Outra pessoa escreveu uma fórmula na sua planilha de pedidos. Ela decide os descontos, e você não sabe direito o que ela faz.</p>
+
+<tryit id="P10" file="P10_explicar_formula.txt" attach="10_formula_para_explicar.txt">
+Objetivo: Me explique uma fórmula de planilha em palavras simples.
+Contexto: A fórmula e o significado de cada coluna estão no arquivo anexado. Não fui eu que escrevi a fórmula e não entendo muito de planilhas.
+Requisitos:
+- Primeiro, explique o que a fórmula faz em 2 ou 3 frases simples.
+- Depois, explique passo a passo.
+- Depois, mostre o que a fórmula devolve nestes 3 exemplos, mostrando a conta:
+  1) Tipo de cliente "Recorrente", total do pedido 600
+  2) Tipo de cliente "Novo", total do pedido 1.200
+  3) Tipo de cliente "Recorrente", total do pedido 1.500
+- Diga se ela funciona do mesmo jeito no Excel e no Planilhas Google.
+Restrições:
+- Nada de termos técnicos. Se precisar usar algum, explique.
+Resultado esperado: A explicação com os três exemplos resolvidos.
+</tryit>
+
+<answer>
+<p><b>Os três exemplos</b></p>
+<p>1) Cliente recorrente, pedido de 600<br>- Pergunta 1: é “Recorrente”? Sim. 600 é pelo menos 500? Sim. As duas respostas são sim.<br>- Resultado: 600 × 0,9 = 540<br>- (Economizou 60, ou seja, 10%.)</p>
+<p>2) Cliente novo, pedido de 1.200<br>- Pergunta 1: é “Recorrente”? Não. Uma das partes é não, então a pergunta inteira é não.<br>- Pergunta 2: 1.200 é pelo menos 1.000? Sim.<br>- Resultado: 1.200 × 0,95 = 1.140<br>- (Economizou 60, ou seja, 5%.)</p>
+<p>3) Cliente recorrente, pedido de 1.500<br>- Pergunta 1: é “Recorrente”? Sim. 1.500 é pelo menos 500? Sim. As duas respostas são sim.<br>- Resultado: 1.500 × 0,9 = 1.350<br>- (Economizou 150, ou seja, 10%.)<br>- Observação: o pedido também passa de 1.000, mas a fórmula já parou na Pergunta 1, então os descontos não se somam. O cliente ganha 10%, não 15%.</p>
+<p class="gap">[...]</p>
+<p>Sim. SE, E e as contas funcionam do mesmo jeito nos dois. Os resultados são os mesmos.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Digite os três exemplos numa cópia da planilha e compare os resultados (540; 1.140; 1.350).</li>
+  <li>Veja se a explicação cobre a ordem das regras: vale a primeira que for verdadeira.</li>
+</check>
+<mistake><p>Pedir a explicação de uma fórmula de memória. Cole sempre a fórmula exata; um caractere diferente muda o sentido.</p></mistake>
+</duo>
+
+<task id="t32" label="Tarefa 3.2" title="Criar uma fórmula a partir de uma frase"/>
+<p class="problem"><b>O problema.</b> Você quer uma coluna que mostre, para cada fatura, “Paga em dia”, “Paga com atraso”, “Vencida” ou “A vencer”.</p>
+
+<tryit id="P11" file="P11_formula_a_partir_de_frase.txt">
+Objetivo: Escreva uma fórmula de planilha para mim.
+Contexto: Na minha planilha, a coluna B tem a data de vencimento de cada fatura e a coluna C tem a data em que ela foi paga. Se a fatura ainda não foi paga, a coluna C fica vazia. Meus dados começam na linha 2. Uso o Excel em português.
+Requisitos:
+- Na coluna D, quero uma fórmula que mostre:
+  - "Paga em dia" se foi paga no dia do vencimento ou antes,
+  - "Paga com atraso" se foi paga depois do vencimento,
+  - "Vencida" se não foi paga e o vencimento já passou,
+  - "A vencer" se não foi paga e o vencimento é hoje ou depois.
+- Me dê a fórmula para a célula D2 e depois me diga como copiar para as linhas de baixo.
+- Diga se ela funciona do mesmo jeito no Excel e no Planilhas Google.
+Restrições:
+- Use só funções comuns (SE, E, HOJE ou parecidas), com os nomes em português e ponto e vírgula. Nada de macros nem scripts.
+Resultado esperado: A fórmula, uma explicação curta em palavras simples e 4 linhas de exemplo que eu possa digitar para testar.
+</tryit>
+
+<answer>
+<p class="mono" style="font-size:7.9pt">=SE(C2="";SE(B2&lt;HOJE();"Vencida";"A vencer");SE(C2&lt;=B2;"Paga em dia";"Paga com atraso"))</p>
+<p class="gap">[...]</p>
+<p>- Não, C está vazia (ainda não foi paga): a fórmula compara o vencimento com a data de hoje.<br>&#160;&#160;- Vencimento antes de hoje: “Vencida”<br>&#160;&#160;- Vencimento hoje ou depois: “A vencer”<br>- Sim, C tem uma data (foi paga): a fórmula compara a data do pagamento com o vencimento.<br>&#160;&#160;- Paga no dia do vencimento ou antes: “Paga em dia”<br>&#160;&#160;- Paga depois do vencimento: “Paga com atraso”</p>
+</answer>
+
+<duo>
+<check>
+  <li>Teste nas 4 linhas de exemplo antes de usar com dados reais. Um teste para cada resultado.</li>
+  <li>Confira o caso-limite: vencimento hoje deve mostrar “A vencer”.</li>
+  <li>As datas precisam ser datas de verdade, não texto (por padrão, datas de verdade ficam alinhadas à direita da célula).</li>
+</check>
+<mistake><p>Colar a fórmula na coluna inteira sem testar. Teste sempre numa cópia da planilha.</p></mistake>
+</duo>
+
+<task id="t33" label="Tarefa 3.3" title="Organizar dados bagunçados"/>
+<p class="problem"><b>O problema.</b> Uma lista de contatos montada a partir de várias fontes tem maiúsculas misturadas, telefones e datas em formatos diferentes e um nome repetido.</p>
+
+<tryit id="P12" file="P12_organizar_dados.txt" attach="12_contatos_baguncados_FICTICIO.csv">
+Objetivo: Organize a lista de contatos anexada.
+Contexto: É uma pequena lista de clientes exportada de lugares diferentes, então a formatação está bagunçada. As colunas são separadas por ponto e vírgula. Datas escritas com barras estão no formato brasileiro (dia/mês/ano).
+Requisitos:
+- Nomes: "Nome Sobrenome", com iniciais maiúsculas.
+- Telefones: todos no formato (11) 0100-1234.
+- E-mails: tudo em minúsculas.
+- Datas em "Último pedido": todas no formato DD/MM/AAAA.
+- Nomes de empresas: mantenha a grafia, corrija só as maiúsculas.
+- Remova pessoas repetidas de forma exata (mesma pessoa, mesmos dados) e me diga quais linhas você removeu.
+- Se faltar algum dado, deixe a célula vazia e me avise.
+Restrições:
+- Não chute informações que faltam.
+- Não mude nenhum algarismo dos telefones.
+Resultado esperado: A lista organizada em tabela e, depois, uma lista curta de todas as mudanças que não foram só de formatação.
+</tryit>
+
+<answer>
+<table>
+  <tr><th>Nome</th><th>Empresa</th><th>Telefone</th><th>E-mail</th><th>Último pedido</th></tr>
+  <tr><td>Maria Santos</td><td>Padaria Santos</td><td class="nowrap">(11) 0100-2231</td><td>maria@padariasantos.example.com</td><td>14/03/2026</td></tr>
+  <tr><td>Marcos Belo</td><td>Belo &amp; Ruiz Paisagismo</td><td class="nowrap">(11) 0100-4410</td><td>marcos@beloruiz.example.com</td><td>30/09/2026</td></tr>
+  <tr><td>Juliana Prado</td><td>Clínica Odontológica Bela Vista</td><td class="nowrap">(11) 0100-7788</td><td>juliana.p@clinicabelavista.example.com</td><td>02/03/2026</td></tr>
+  <tr><td>Tomás Alves</td><td>Alves Eventos</td><td class="nowrap">(11) 0100-9902</td><td>tomas@alveseventos.example.com</td><td>02/10/2026</td></tr>
+</table>
+<p class="gap">[...]</p>
+<p>1. Removi uma repetição: a segunda linha “Belo, Marcos” (linha 5 dos dados, ou linha 6 na planilha se você contar o cabeçalho). Ela tinha o mesmo nome, empresa, telefone e data da primeira linha do Marcos Belo. A única diferença era que, na primeira linha, o e-mail e a empresa estavam em maiúsculas e a data estava em outro formato; depois de padronizar, as duas linhas ficaram iguais. Mantive uma.</p>
+</answer>
+
+<duo>
+<check>
+  <li>O número de pessoas antes e depois é o mesmo, tirando as repetições informadas.</li>
+  <li>Os algarismos dos telefones não mudaram (compare os quatro últimos de cada número).</li>
+  <li>Datas ambíguas: “10/02/2026” é 10 de fevereiro no formato brasileiro, mas 2 de outubro no americano. Alguns sistemas exportam no formato americano. Veja se a regra certa foi usada.</li>
+</check>
+<mistake><p>Organizar uma lista com dados reais de clientes numa ferramenta não aprovada. Pratique com o arquivo fictício. Com dados reais, siga a política da empresa, ou peça ao assistente os passos ou as fórmulas e faça a limpeza você mesmo na planilha.</p></mistake>
+</duo>
+
+<task id="t34" label="Tarefa 3.4" title="Uma análise rápida de um arquivo CSV"/>
+<p class="problem"><b>O problema.</b> Você tem os pedidos de um trimestre num arquivo CSV e quer os totais por mês, por tipo de cliente e por produto. (Um arquivo CSV é uma tabela em texto simples; a maioria dos sistemas consegue exportar um.)</p>
+
+<tryit id="P13" file="P13_analise_csv.txt" attach="13_pedidos_3tri_FICTICIO.csv">
+Objetivo: Faça uma análise simples do arquivo de vendas anexado.
+Contexto: O arquivo CSV lista nossos pedidos de julho a setembro. Cada linha é um pedido. As colunas são separadas por ponto e vírgula. A coluna valor_pedido_reais é o valor do pedido em reais, com vírgula decimal.
+Requisitos:
+- Número total de pedidos e valor total das vendas.
+- Vendas totais por mês (julho, agosto, setembro).
+- Vendas totais e número de pedidos por tipo_cliente (Recorrente e Novo).
+- Os 3 produtos que mais venderam em valor.
+- Depois, 3 observações curtas em palavras simples, baseadas só nesses números.
+- Mostre os totais em tabelas.
+Restrições:
+- Não tente adivinhar motivos (por exemplo, por que um mês vendeu mais).
+- Se não conseguir ler o arquivo, diga isso em vez de inventar números.
+Resultado esperado: As tabelas, depois as 3 observações e, por último, uma linha explicando como eu confiro o total geral na minha planilha.
+</tryit>
+
+<answer>
+<p><b>Vendas totais por mês</b></p>
+<table>
+  <tr><th>Mês</th><th class="r">Pedidos</th><th class="r">Vendas totais</th><th class="r">Parte do total</th></tr>
+  <tr><td>Julho</td><td class="r">9</td><td class="r">R$ 2.515,00</td><td class="r">25,3%</td></tr>
+  <tr><td>Agosto</td><td class="r">9</td><td class="r">R$ 3.445,00</td><td class="r">34,7%</td></tr>
+  <tr><td>Setembro</td><td class="r">10</td><td class="r">R$ 3.965,00</td><td class="r">39,9%</td></tr>
+  <tr><td><b>Total</b></td><td class="r"><b>28</b></td><td class="r"><b>R$ 9.925,00</b></td><td class="r"><b>100%</b></td></tr>
+</table>
+<p class="gap">[...] (As porcentagens somam 99,9% por causa do arredondamento.)</p>
+</answer>
+
+<duo>
+<check>
+  <li>Confira você mesmo o total geral com =SOMA na sua planilha. Se der diferente, não use nenhum dos números.</li>
+  <li>Os totais por mês e os totais por tipo de cliente precisam, cada um, somar o total geral.</li>
+  <li>As observações precisam sair dos números, não de palpites sobre os motivos.</li>
+</check>
+<mistake><p>Confiar em conta que você não conferiu. Assistentes de IA podem errar contas, principalmente em listas longas. A sua planilha é a fonte da verdade; o assistente ajuda você a ler.</p></mistake>
+</duo>
+
+<!-- ================= CAPÍTULO 4 ================= -->
+<chapter id="c4" num="4" kicker="Capítulo 4" title="De PDF para tabela" lead="Transformar uma nota fiscal em PDF numa tabela que você confere e cola na planilha."/>
+
+<p>Digitar os números de uma nota fiscal em PDF é lento, e os erros aparecem. O assistente consegue ler o PDF e colocar cada linha numa tabela. A sua parte é conferir cada valor, porque um número errado na contabilidade custa mais caro do que o tempo economizado.</p>
+
+<div class="fig">
+<svg viewBox="0 0 300 80" width="300pt" height="80pt">
+  <rect x="6" y="6" width="50" height="68" rx="3" fill="var(--white)" stroke="var(--primary)" stroke-width="1.6"/>
+  <rect x="14" y="15" width="24" height="4" rx="2" fill="var(--primary)"/><rect x="14" y="26" width="34" height="3" rx="1.5" fill="var(--cool-1)"/><rect x="14" y="34" width="34" height="3" rx="1.5" fill="var(--cool-1)"/><rect x="14" y="42" width="34" height="3" rx="1.5" fill="var(--cool-1)"/>
+  <rect x="14" y="58" width="16" height="8" rx="1.5" fill="var(--pdf-red)"/><text x="22" y="64" text-anchor="middle" font-family="Inter" font-weight="700" font-size="4.8" fill="var(--white)">PDF</text>
+  <text x="84" y="34" text-anchor="middle" font-family="Inter" font-size="5.8" fill="var(--ink-2)">anexar</text>
+  <path d="M66 40h32" stroke="var(--primary)" stroke-width="1.3"/><path d="M100 40l-5-3v6z" fill="var(--primary)"/>
+  <rect x="108" y="10" width="78" height="60" rx="3" fill="var(--white)" stroke="var(--primary)" stroke-width="1.6"/>
+  <path d="M108 13a3 3 0 0 1 3-3h72a3 3 0 0 1 3 3v8h-78z" fill="var(--primary)"/>
+  <path d="M108 37h78M108 53h78M134 21v49M160 21v49" stroke="var(--cool-2)" stroke-width="0.9"/>
+  <text x="216" y="34" text-anchor="middle" font-family="Inter" font-size="5.8" fill="var(--ink-2)">você confere</text>
+  <path d="M196 40h32" stroke="var(--primary)" stroke-width="1.3"/><path d="M230 40l-5-3v6z" fill="var(--primary)"/>
+  <circle cx="258" cy="40" r="20" fill="var(--accent)"/><path d="M248 40.5l7 7 12-13" fill="none" stroke="var(--primary-deep)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<p class="cap">Entra o PDF, sai a tabela, e depois cada valor é conferido com o original.</p>
+</div>
+
+<task id="t41" label="Tarefa 4.1" title="De nota fiscal em PDF para tabela conferida"/>
+<p class="problem"><b>O problema.</b> A nota fiscal de um fornecedor chegou em PDF. Você precisa das linhas e dos totais na sua planilha, sem nenhum erro.</p>
+
+<tryit id="P14" file="P14_nota_fiscal_para_tabela.txt" attach="14_nota_litoral_papeis_50817.pdf">
+Objetivo: Transforme a nota fiscal em PDF anexada numa tabela que eu possa conferir e colar numa planilha.
+Contexto: É a nota fiscal de um fornecedor. Preciso lançar na nossa contabilidade, então cada número precisa estar exato.
+Requisitos:
+- Primeiro, uma tabela de cabeçalho com: Fornecedor, CNPJ, Número da nota, Data de emissão, Vencimento.
+- Depois, uma tabela de itens com: Código, Descrição, Quantidade, Valor unitário, Valor total.
+- Depois, uma tabela de totais com todas as linhas que aparecem abaixo dos itens (subtotal, desconto, frete, total), exatamente como impressas.
+- Copie todos os números exatamente como estão impressos. Não arredonde.
+- Depois, confira as contas: quantidade x valor unitário dá o valor total de cada linha, e os totais fecham? Mostre a conferência.
+Restrições:
+- Se alguma parte do PDF estiver ilegível, diga qual. Não chute.
+Resultado esperado: As três tabelas, depois a conferência das contas e, por último, uma lista de tudo o que não bateu.
+</tryit>
+
+<answer>
+<p><b>2. Itens</b></p>
+<table>
+  <tr><th>Código</th><th>Descrição</th><th class="r">Qtd.</th><th class="r">Valor unitário</th><th class="r">Valor total</th></tr>
+  <tr><td>CB-115</td><td>Papel couché brilho 115 g/m², 66×96 cm, caixa</td><td class="r">12</td><td class="r">R$ 312,00</td><td class="r">R$ 3.744,00</td></tr>
+  <tr><td>CF-250</td><td>Papel couché fosco 250 g/m², 66×96 cm, caixa</td><td class="r">4</td><td class="r">R$ 398,50</td><td class="r">R$ 1.594,00</td></tr>
+  <tr><td>EO-500</td><td>Envelope ofício branco, caixa com 500</td><td class="r">6</td><td class="r">R$ 89,90</td><td class="r">R$ 539,40</td></tr>
+  <tr><td>PL-01</td><td>Taxa de palete</td><td class="r">1</td><td class="r">R$ 45,00</td><td class="r">R$ 45,00</td></tr>
+</table>
+</answer>
+
+<duo>
+<check label="Confira · Cada valor, toda vez">
+  <li>Abra o PDF ao lado da tabela. Marque cada número com o dedo: código, quantidade, valor unitário, valor total.</li>
+  <li>Refaça na planilha cada linha (quantidade × valor unitário) e os totais.</li>
+  <li>Confira o número da nota, o CNPJ e o vencimento: são os dados mais copiados errado na contabilidade.</li>
+  <li>Pratique de novo com a segunda nota do pacote (<i>14b_nota_brilho_embalagens…</i>). Ela não tem linha de desconto; a tabela não deve inventar uma.</li>
+</check>
+<mistake><p>Usar um documento escaneado ou uma foto do celular. Se o PDF for a imagem de um papel, o assistente pode ler algarismos errados (3 e 8, 1 e 7). Confira essas notas com mais cuidado ainda, ou digite você mesmo. Nunca deixe o assistente decidir se uma nota deve ser paga.</p></mistake>
+</duo>
+
+<info label="Nossos testes"><p>Rodamos este prompt nas duas notas de prática. Nas duas vezes, todos os valores bateram com o PDF e a conferência das contas estava certa. Isso é um bom sinal para PDFs digitais e legíveis, não uma garantia para qualquer nota.</p></info>
+
+<!-- ================= CAPÍTULO 5 ================= -->
+<chapter id="c5" num="5" kicker="Capítulo 5" title="Reuniões e planejamento" lead="Uma pauta, uma ata a partir de anotações, uma lista de tarefas com prazos e um plano para a sua semana."/>
+
+<task id="t51" label="Tarefa 5.1" title="Montar a pauta de uma reunião"/>
+<p class="problem"><b>O problema.</b> Você tem cinco assuntos e 45 minutos. Quer uma pauta com horários que leve a decisões, não só a conversa.</p>
+
+<tryit id="P15" file="P15_pauta_reuniao.txt">
+Objetivo: Crie a pauta de uma reunião de equipe de 45 minutos.
+Contexto: Gráfica pequena, 5 funcionários. Reunião na quinta-feira, 19/11, das 8h30 às 9h15. Assuntos:
+- Resultado dos novos e-mails de "pedido pronto" (primeira semana)
+- Escala de fim de ano e quem cobre os sábados de dezembro
+- Catálogo do Folha Verde: o que aprendemos
+- Checklist de provas: está funcionando?
+- Assuntos gerais
+Requisitos:
+- Dê a cada assunto um horário, somando exatamente 45 minutos.
+- Para cada assunto, coloque o objetivo (decidir, informar ou discutir) e uma pergunta a ser respondida.
+- Deixe a coluna "Responsável" em branco para eu preencher.
+Restrições:
+- Não acrescente assuntos.
+Resultado esperado: Uma tabela com as colunas Horário, Assunto, Objetivo, Pergunta a responder, Responsável. Depois, uma frase curta para mandar junto com o convite.
+</tryit>
+
+<answer>
+<table>
+  <tr><th style="width:17%">Horário</th><th style="width:26%">Assunto</th><th>Objetivo</th><th>Pergunta a responder</th><th>Responsável</th></tr>
+  <tr><td>8h30–8h38 (8 min)</td><td>Resultado dos novos e-mails de “pedido pronto” (primeira semana)</td><td>Informar</td><td>Depois da primeira semana, os clientes estão retirando mais rápido e ligando menos para saber se o pedido está pronto?</td><td></td></tr>
+  <tr><td>8h38–8h53 (15 min)</td><td>Escala de fim de ano e sábados de dezembro</td><td>Decidir</td><td>Quem cobre cada sábado de dezembro?</td><td></td></tr>
+</table>
+<p class="gap">[...]</p>
+<p>Total: 45 minutos</p>
+</answer>
+
+<duo>
+<check>
+  <li>Some os minutos você mesmo.</li>
+  <li>Não apareceram assuntos a mais.</li>
+  <li>A data e o dia da semana batem com o seu calendário.</li>
+</check>
+<mistake><p>Dia da semana errado. É comum a data e o dia da semana não baterem, até em arquivos revisados. Compare sempre a data e o dia da semana num calendário de verdade.</p></mistake>
+</duo>
+
+<task id="t52" label="Tarefa 5.2" title="Ata a partir de anotações soltas"/>
+<p class="problem"><b>O problema.</b> Você fez anotações rápidas numa reunião de equipe. Agora o pessoal precisa de uma ata organizada e de uma lista clara de quem faz o quê.</p>
+
+<tryit id="P16" file="P16_ata_a_partir_de_anotacoes.txt" attach="16_anotacoes_reuniao.txt">
+Objetivo: Transforme minhas anotações soltas de reunião numa ata organizada.
+Contexto: As anotações anexadas são de uma reunião de equipe da nossa gráfica.
+Requisitos:
+- Cabeçalho: nome da reunião, data, horário, local, quem participou, quem faltou.
+- Uma seção curta por assunto: o que foi discutido, o que foi decidido.
+- Termine com uma tabela de itens de ação: Ação, Responsável, Prazo.
+- Copie nomes e datas exatamente.
+Restrições:
+- Não acrescente nada que não esteja nas anotações.
+- Se algo não foi decidido, escreva "não decidido". Se uma ação não tem prazo, escreva "não informado".
+Resultado esperado: A ata, pronta para mandar por e-mail para a equipe.
+</tryit>
+
+<answer>
+<table>
+  <tr><th>Ação</th><th>Responsável</th><th>Prazo</th></tr>
+  <tr><td>Verificar com a empresa do site as configurações de envio (e-mail de pedido pronto caindo no spam)</td><td>Jorge</td><td>não informado</td></tr>
+  <tr><td>Ligar o e-mail de pedido pronto para todos os pedidos</td><td>Jorge</td><td>13/11</td></tr>
+  <tr><td>Colocar na porta o aviso de horário de fim de ano</td><td>Márcia</td><td>12/11</td></tr>
+  <tr><td>Atualizar o horário de fim de ano no perfil da empresa no Google</td><td>Márcia</td><td>12/11</td></tr>
+</table>
+</answer>
+
+<duo>
+<check>
+  <li>Presença: as pessoas certas como presentes e ausentes.</li>
+  <li>“Não decidido” continua “não decidido”. Nada virou decisão sem ter sido.</li>
+  <li>Cada ação tem o responsável e a data das suas anotações.</li>
+</check>
+<mistake><p>Uma ata que registra o que <i>deveria</i> ter sido decidido. Mande a ata para um dos participantes confirmar antes de enviar para todos.</p></mistake>
+</duo>
+
+<task id="t53" label="Tarefa 5.3" title="Lista de tarefas com prazos"/>
+<p class="problem"><b>O problema.</b> A partir das mesmas anotações, você quer um checklist curto para deixar na mesa, em ordem de data.</p>
+
+<tryit id="P17" file="P17_lista_de_tarefas_com_prazos.txt" attach="16_anotacoes_reuniao.txt">
+Objetivo: Faça uma lista de tarefas com prazos a partir das anotações de reunião anexadas.
+Contexto: Quero um checklist simples para deixar na minha mesa.
+Requisitos:
+- Só tarefas que alguém aceitou fazer.
+- Ordene pelo prazo, do mais próximo para o mais distante. Tarefas sem prazo vão para o fim.
+- Escreva cada linha assim: [ ] Prazo - Responsável - Tarefa
+- Use as datas como estão escritas nas anotações.
+Restrições:
+- Não invente prazos. Escreva "sem data" se nenhum prazo foi dado.
+Resultado esperado: Só o checklist.
+</tryit>
+
+<answer>
+<p>[ ] 11/11 - Helena - Finalizar o checklist de provas (incluir telefone + conferência de preço no topo) e começar a usar em todas as provas<br>
+[ ] 12/11 - Márcia - Colocar o aviso de horário de fim de ano na porta e atualizar o perfil no Google (fechado sex 20/11, feriado da Consciência Negra; 24/12 e 31/12 fecha ao meio-dia)<br>
+[ ] 13/11 - Jorge - Verificar as configurações de envio com a empresa do site (1 cliente recebeu o e-mail de pedido pronto no spam) e ligar o e-mail para todos os pedidos<br>
+[ ] sem data - Sérgio - Perguntar ao Caio, quando ele voltar, quando fazer o treinamento na guilhotina nova</p>
+</answer>
+
+<duo>
+<check>
+  <li>Ordenado por data, do mais próximo ao mais distante; os “sem data” no fim.</li>
+  <li>Só tarefas que alguém aceitou fazer.</li>
+  <li>Conversas gerais não devem aparecer na lista.</li>
+</check>
+<mistake><p>Tarefas juntas. Se uma linha tem dois trabalhos (verificar uma configuração e ligar os e-mails), separe em duas, para dar para marcar cada uma.</p></mistake>
+</duo>
+
+<task id="t54" label="Tarefa 5.4" title="Planejar a sua semana"/>
+<p class="problem"><b>O problema.</b> Você tem uma lista de tarefas, alguns compromissos com hora marcada e alguns prazos. Quer um plano realista que deixe espaço para imprevistos.</p>
+
+<tryit id="P18" file="P18_planejar_semana.txt" attach="18_tarefas_semana.txt">
+Objetivo: Me ajude a planejar minha semana de trabalho.
+Contexto: Minha lista de tarefas da próxima semana está anexada, com estimativas de tempo, compromissos com hora marcada e prazos. Trabalho das 9h às 18h, de segunda a sexta, com almoço das 12h às 13h.
+Requisitos:
+- Faça um plano dia a dia (segunda a sexta) com blocos de horário.
+- Coloque primeiro os compromissos com hora marcada e os prazos que não podem atrasar.
+- Deixe pelo menos 30 minutos livres toda tarde para imprevistos.
+- Se não couber tudo, me diga o que não coube. Não espreme.
+Restrições:
+- Não mude meus compromissos de horário.
+- Não mude minhas estimativas de tempo.
+Resultado esperado: Uma tabela pequena por dia (Horário, Tarefa) e, depois, duas listas curtas: "Não coube" e "Para confirmar".
+</tryit>
+
+<answer>
+<p><b>Segunda-feira, 09/11</b></p>
+<table>
+  <tr><th style="width:24%">Horário</th><th>Tarefa</th></tr>
+  <tr><td>9h00–9h15</td><td>Ligar para a Raquel, do Folha Verde, sobre a aprovação da capa (logo cedo, porque a capa entra na impressão à tarde)</td></tr>
+  <tr><td>9h15–10h00</td><td>Responder e-mails (45 min)</td></tr>
+  <tr><td>10h00–11h00</td><td>Verificar o problema dos e-mails de pedido pronto no spam (1 h)</td></tr>
+  <tr><td>11h00–12h00</td><td>Horário livre</td></tr>
+  <tr><td>12h00–13h00</td><td>Almoço</td></tr>
+</table>
+</answer>
+
+<duo>
+<check>
+  <li>Os compromissos estão no horário real e não foram mudados.</li>
+  <li>Suas estimativas de tempo não foram encurtadas para caber.</li>
+  <li>Os prazos caem antes da hora limite (o relatório de sexta antes das 15h).</li>
+</check>
+<mistake><p>Um plano cheio até o último minuto. O dia real tem interrupções; mantenha a folga diária.</p></mistake>
+</duo>
+
+<!-- ================= CAPÍTULO 6 ================= -->
+<chapter id="c6" num="6" kicker="Capítulo 6" title="Usar a IA com segurança" lead="Privacidade, política da empresa, o que nunca entregar e como fazer o assistente admitir o que não sabe."/>
+
+<h2 class="h-plain">Privacidade</h2>
+<p>Tudo o que você cola numa conversa vai para a empresa que oferece o serviço. Pense nisso como mandar um e-mail para uma empresa de fora. Antes de colar, pergunte: <i>eu poderia mandar isto por e-mail para um desconhecido?</i> Se a resposta for não, não cole.</p>
+<ul class="dots">
+  <li><b>Tire o que identifica as pessoas.</b> Troque nomes por papéis (“a cliente”, “Funcionário A”) e tire números de conta, CPF, endereços e telefones. Isso se chama <b>anonimizar</b>.</li>
+  <li><b>Peça o método, não o processamento.</b> Com dados sensíveis, pergunte “Como faço isso no Excel?” e faça você mesmo, em vez de colar os dados.</li>
+  <li><b>Leia as configurações de privacidade do serviço que você usa.</b> As opções (como permitir ou não que suas conversas sejam usadas para treinar a IA) e os nomes delas mudam com o tempo.</li>
+</ul>
+
+<h2>A política da empresa vem primeiro</h2>
+<p>Muitas empresas têm regras sobre ferramentas de IA: quais estão aprovadas, que dados podem ser usados e se um texto escrito com IA precisa ser identificado. Pergunte ao seu gestor ou à equipe de TI. Se a empresa oferece uma ferramenta própria aprovada, use essa no trabalho. Essas regras podem ser mais rígidas do que qualquer coisa deste guia, e são elas que valem. A LGPD (Lei Geral de Proteção de Dados) também se aplica a dados de clientes e funcionários.</p>
+
+<h2>Nunca automatize sem revisão humana</h2>
+<watch label="Uma pessoa precisa decidir">
+<p>Não deixe uma resposta de IA, sem a revisão de uma pessoa qualificada, decidir ou resolver nada sobre:</p>
+<ul class="dots">
+  <li><b>Pessoas:</b> contratação, demissão, salário, avaliação de desempenho, advertências.</li>
+  <li><b>Dinheiro:</b> pagamentos, reembolsos, concessão de crédito, preços em contratos.</li>
+  <li><b>Questões jurídicas:</b> contratos, reclamações, tudo o que pode acabar com um advogado ou no Procon.</li>
+  <li><b>Saúde:</b> diagnósticos, tratamentos, informações de saúde.</li>
+</ul>
+<p>O assistente pode ajudar você a escrever ou organizar. Uma pessoa responsável lê, confere e decide.</p>
+</watch>
+
+<h2>Alucinações: quando a resposta é inventada</h2>
+<p>Um assistente pode escrever uma política, uma lei, uma citação ou um número que não existe, no mesmo tom confiante de uma resposta certa. Isso é mais provável quando você pergunta sobre coisas que não entregou a ele: as regras da sua empresa, os preços de hoje, uma pessoa específica, acontecimentos recentes. Dois prompts ajudam.</p>
+
+<task id="t61" label="Tarefa 6.1" title="Pedir que ele diga quando não sabe"/>
+<p class="problem"><b>O problema.</b> Você quer que o assistente admita a dúvida em vez de chutar. Mande isto no começo da conversa e depois faça sua pergunta.</p>
+
+<tryit id="P19" file="P19_dizer_quando_nao_sabe.txt">
+Antes de responder às minhas próximas perguntas, siga estas regras até o fim desta conversa:
+1. Se você não souber alguma coisa, ou não tiver certeza, diga "Não tenho certeza" e explique o que precisaria saber.
+2. Não invente nomes, números, datas, citações, leis nem fontes.
+3. Se a minha pergunta depender de informações que você não tem (como as políticas da minha empresa ou os preços de hoje), diga isso e me diga onde eu poderia conferir.
+4. Quando você der uma informação que eu deva conferir, marque com [CONFERIR].
+Responda "OK" se entendeu. Depois eu faço a minha pergunta.
+</tryit>
+
+<p>Por exemplo, em seguida pergunte: <i>“Qual é a política de reembolso da nossa empresa para pedidos que chegam danificados, e quantos dias o cliente tem para pedir?”</i> O assistente não tem como saber isso.</p>
+
+<answer>
+<p><b>Resposta 2</b><br>Não tenho certeza. Não tenho a política de reembolso da sua empresa. Não consigo ver os arquivos, o site nem os sistemas internos de vocês, então não sei as regras para pedidos danificados nem quantos dias o cliente tem para pedir. Qualquer número que eu desse seria um chute, e um chute errado poderia fazer você informar algo errado a um cliente.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Ele inventou uma política, um número de dias ou uma lei? Não deveria.</li>
+  <li>Tudo o que vier marcado com [CONFERIR] vai para a sua lista do que conferir.</li>
+</check>
+<mistake><p>Achar que as regras garantem honestidade. Elas diminuem os chutes; não acabam com eles. Você continua conferindo.</p></mistake>
+</duo>
+
+<task id="t62" label="Tarefa 6.2" title="Listar o que eu preciso conferir"/>
+<p class="problem"><b>O problema.</b> Você tem uma resposta longa e quer saber que partes conferir. Mande isto na mesma conversa, logo depois da resposta. No nosso teste, usamos depois da Tarefa 1.1.</p>
+
+<tryit id="P20" file="P20_listar_fatos_para_conferir.txt">
+Olhe de novo a sua última resposta nesta conversa.
+Faça uma lista de todas as informações dela que eu devo conferir antes de usar: nomes, números, datas, preços, leis, regras e citações.
+Para cada uma, me diga:
+- a informação, exatamente como você escreveu,
+- de onde ela veio (do meu arquivo, da minha mensagem ou do seu conhecimento geral),
+- quanta certeza você tem (alta, média, baixa),
+- como eu poderia conferir.
+Não mude nem defenda a resposta. Só faça a lista.
+</tryit>
+
+<answer>
+<table>
+  <tr><th style="width:4%">#</th><th style="width:22%">A informação, exatamente como escrevi</th><th style="width:24%">De onde veio</th><th style="width:13%">Quanta certeza</th><th>Como conferir</th></tr>
+  <tr><td>1</td><td>Assunto: Re: Reimpressão dos folders - prazo e papel?</td><td>E-mail da Juliana (copiei o assunto dela e acrescentei “Re:”)</td><td>Alta</td><td>Compare com o assunto do e-mail dela. Se você clicar em Responder, seu programa de e-mail faz isso por você.</td></tr>
+  <tr><td colspan="5" style="color:var(--muted)">[...]</td></tr>
+  <tr><td>4</td><td>até quinta-feira, 19/11</td><td>Data: e-mail da Juliana e seu arquivo de informações. “Quinta-feira”: seu arquivo.</td><td>Alta</td><td>Veja num calendário deste ano se 19/11 cai mesmo numa quinta-feira.</td></tr>
+  <tr><td>5</td><td>aprove a prova até quinta-feira, 12/11</td><td>Seu arquivo de informações</td><td>Alta, de que bate com seu arquivo</td><td>Confira seu arquivo. Depois confirme com a produção se esse prazo ainda vale hoje.</td></tr>
+</table>
+</answer>
+
+<duo>
+<check>
+  <li>Comece pelas linhas marcadas como “conhecimento geral” ou com certeza “média” ou “baixa”.</li>
+  <li>Confira também uma linha com certeza “alta”: certeza não é prova.</li>
+</check>
+<mistake><p>Pedir ao assistente para conferir a si mesmo e parar por aí. A lista dele mostra onde olhar; quem olha é você.</p></mistake>
+</duo>
+
+<!-- ================= CAPÍTULO 7 ================= -->
+<chapter id="c7" num="7" kicker="Capítulo 7" title="Monte sua biblioteca de prompts" run="Sua biblioteca de prompts" lead="Guarde os prompts que funcionaram, para que da próxima vez leve um minuto."/>
+
+<p>Quando um prompt dá uma boa resposta, vale a pena guardar. Em poucas semanas você vai ter um pequeno conjunto de prompts para os trabalhos que mais faz. Essa é a sua <b>biblioteca de prompts</b>.</p>
+
+<h2>Um jeito de organizar</h2>
+<ol class="num">
+  <li>Crie um documento chamado <i>Meus prompts</i> (no Word, no Google Docs ou num arquivo de texto simples), ou uma pasta com um arquivo de texto por prompt, como a pasta <i>prompts</i> do seu pacote.</li>
+  <li>Para cada prompt, escreva: um título curto, quando usar, o prompt com as lacunas entre [COLCHETES] e uma observação sobre o que conferir.</li>
+  <li>Numere os prompts (01, 02, 03…) para ficarem em ordem.</li>
+  <li>Quando mudar um prompt, guarde a versão antiga embaixo, com a data. Se a nova funcionar pior, você volta.</li>
+</ol>
+
+<table class="grid">
+  <tr><th style="width:24%">Campo</th><th>Exemplo</th></tr>
+  <tr><td class="k">Título</td><td>07 · Lembrete de pagamento (segunda cobrança)</td></tr>
+  <tr><td class="k">Quando usar</td><td>Um bom cliente está atrasado e não respondeu ao primeiro lembrete.</td></tr>
+  <tr><td class="k">Prompt</td><td>O modelo da Tarefa 7.1, com [NOME DO CLIENTE], [VALOR]…</td></tr>
+  <tr><td class="k">Conferir</td><td>Número da fatura, valor, vencimento; sem multa, juros nem ameaça.</td></tr>
+</table>
+
+<watch label="Mantenha a biblioteca limpa"><p>Não guarde dados reais de clientes dentro dos modelos. Guarde as lacunas e preencha a cada uso.</p></watch>
+
+<task id="t71" label="Tarefa 7.1" title="Transformar uma boa conversa em modelo"/>
+<p class="problem"><b>O problema.</b> Uma conversa deu certo e você quer reaproveitar. Mande isto na mesma conversa, depois da boa resposta. No nosso teste, usamos depois da Tarefa 1.2.</p>
+
+<tryit id="P21" file="P21_salvar_como_modelo.txt">
+Esta conversa funcionou bem. Me ajude a transformá-la num prompt reutilizável, que eu possa guardar e usar de novo.
+Requisitos:
+- Use as 5 partes: Objetivo, Contexto, Requisitos, Restrições, Resultado esperado.
+- Troque os detalhes que vão mudar da próxima vez por lacunas claras entre colchetes, como [NOME DO CLIENTE] ou [PRAZO].
+- Mantenha as regras que fizeram a resposta ficar boa.
+- Dê um título curto, para eu encontrar depois.
+Resultado esperado: O título e, depois, o modelo num único bloco que eu possa copiar.
+</tryit>
+
+<answer>
+<p>Título: Fatura vencida – lembrete educado de cobrança</p>
+<p class="gap">[...]</p>
+<p>Objetivo: Escrever um lembrete educado de [PRIMEIRA / SEGUNDA / ÚLTIMA] cobrança sobre uma fatura vencida.</p>
+<p class="gap">[...]</p>
+<p>Requisitos:<br>- Mencione o número da fatura, o valor e a data de vencimento original.<br>- Se um lembrete anterior já foi enviado, mencione rapidamente.<br>- Diga como o cliente pode pagar.<br>- Peça que ele responda se houver algum problema com a fatura.<br>- Cordial, mas claro. No máximo [140] palavras.</p>
+</answer>
+
+<duo>
+<check>
+  <li>Nenhum nome ou número real ficou no modelo.</li>
+  <li>Suas regras importantes (as restrições) continuam lá.</li>
+  <li>Teste o modelo uma vez com dados novos antes de guardar.</li>
+</check>
+<mistake><p>Guardar um modelo que nunca foi testado de novo. Rode uma vez com dados novos e compare com a sua lista Confira.</p></mistake>
+</duo>
+
+<!-- ================= APÊNDICE A ================= -->
+<chapter id="ca" num="A" kicker="Apêndice A" title="Biblioteca de prompts" lead="Os 21 prompts num só lugar. O texto completo de cada um está na tarefa e na pasta prompts do pacote."/>
+
+<table class="grid compact" style="font-size:8.6pt">
+  <tr><th style="width:9%">Nº</th><th style="width:35%">Prompt</th><th>Arquivo em prompts/</th><th style="width:9%" class="r">Pág.</th></tr>
+  <tr><td>P01</td><td>Responder às perguntas de uma cliente</td><td>P01_responder_cliente.txt</td><td class="r"><a class="pgref" href="#t11"></a></td></tr>
+  <tr><td>P02</td><td>Cobrar um pagamento atrasado</td><td>P02_cobranca_educada.txt</td><td class="r"><a class="pgref" href="#t12"></a></td></tr>
+  <tr><td>P03</td><td>Dizer não, com gentileza</td><td>P03_recusar_pedido.txt</td><td class="r"><a class="pgref" href="#t13"></a></td></tr>
+  <tr><td>P04</td><td>Pôr em dia uma conversa longa</td><td>P04_resumir_conversa.txt</td><td class="r"><a class="pgref" href="#t14"></a></td></tr>
+  <tr><td>P05</td><td>Traduzir sem perder o tom</td><td>P05_traduzir_mantendo_tom.txt</td><td class="r"><a class="pgref" href="#t15"></a></td></tr>
+  <tr><td>P06</td><td>Resumir um relatório</td><td>P06_resumir_relatorio.txt</td><td class="r"><a class="pgref" href="#t21"></a></td></tr>
+  <tr><td>P07</td><td>Tirar os itens de ação</td><td>P07_itens_de_acao.txt</td><td class="r"><a class="pgref" href="#t22"></a></td></tr>
+  <tr><td>P08</td><td>Reescrever para outro público</td><td>P08_reescrever_para_publico.txt</td><td class="r"><a class="pgref" href="#t23"></a></td></tr>
+  <tr><td>P09</td><td>Relatório a partir de anotações</td><td>P09_relatorio_a_partir_de_anotacoes.txt</td><td class="r"><a class="pgref" href="#t24"></a></td></tr>
+  <tr><td>P10</td><td>Explicar uma fórmula</td><td>P10_explicar_formula.txt</td><td class="r"><a class="pgref" href="#t31"></a></td></tr>
+  <tr><td>P11</td><td>Fórmula a partir de uma frase</td><td>P11_formula_a_partir_de_frase.txt</td><td class="r"><a class="pgref" href="#t32"></a></td></tr>
+  <tr><td>P12</td><td>Organizar dados bagunçados</td><td>P12_organizar_dados.txt</td><td class="r"><a class="pgref" href="#t33"></a></td></tr>
+  <tr><td>P13</td><td>Análise de um arquivo CSV</td><td>P13_analise_csv.txt</td><td class="r"><a class="pgref" href="#t34"></a></td></tr>
+  <tr><td>P14</td><td>De nota fiscal em PDF para tabela</td><td>P14_nota_fiscal_para_tabela.txt</td><td class="r"><a class="pgref" href="#t41"></a></td></tr>
+  <tr><td>P15</td><td>Pauta de reunião</td><td>P15_pauta_reuniao.txt</td><td class="r"><a class="pgref" href="#t51"></a></td></tr>
+  <tr><td>P16</td><td>Ata a partir de anotações</td><td>P16_ata_a_partir_de_anotacoes.txt</td><td class="r"><a class="pgref" href="#t52"></a></td></tr>
+  <tr><td>P17</td><td>Lista de tarefas com prazos</td><td>P17_lista_de_tarefas_com_prazos.txt</td><td class="r"><a class="pgref" href="#t53"></a></td></tr>
+  <tr><td>P18</td><td>Planejar a semana</td><td>P18_planejar_semana.txt</td><td class="r"><a class="pgref" href="#t54"></a></td></tr>
+  <tr><td>P19</td><td>Dizer quando não sabe</td><td>P19_dizer_quando_nao_sabe.txt</td><td class="r"><a class="pgref" href="#t61"></a></td></tr>
+  <tr><td>P20</td><td>Listar o que conferir</td><td>P20_listar_fatos_para_conferir.txt</td><td class="r"><a class="pgref" href="#t62"></a></td></tr>
+  <tr><td>P21</td><td>Salvar uma conversa como modelo</td><td>P21_salvar_como_modelo.txt</td><td class="r"><a class="pgref" href="#t71"></a></td></tr>
+</table>
+<p class="small">O pacote também traz o arquivo <i>SHA256SUMS.txt</i>, uma lista de “impressões digitais” de cada arquivo de prompt. Você não precisa dele; ele serve para confirmar que os arquivos não foram alterados.</p>
+
+<div class="blank-tpl">
+<tryit label="Modelo em branco · 5 partes" file="P00_modelo_em_branco.txt">
+Objetivo: [o que você quer que seja feito, em uma frase]
+
+Contexto: [a situação, para quem é, o que vai anexado]
+
+Requisitos:
+- [o que a resposta precisa ter]
+- [use só as informações do meu arquivo]
+
+Restrições:
+- [o que ela não pode fazer]
+- [não chute; diga se faltar alguma informação]
+
+Resultado esperado: [um e-mail / uma lista / uma tabela], [tamanho]
+</tryit>
+</div>
+
+<!-- ================= APÊNDICE B ================= -->
+<chapter id="cb" num="B" kicker="Apêndice B" title="Glossário" lead="O significado, em palavras simples, dos termos usados neste guia."/>
+
+<dl class="gloss">
+  <dt>Alça de preenchimento</dt><dd>O quadradinho no canto inferior direito da célula selecionada; arraste para copiar uma fórmula para baixo.</dd>
+  <dt>Alucinação</dt><dd>Uma resposta que parece verdadeira, mas foi inventada: um fato, número, nome ou fonte falso.</dd>
+  <dt>Anexo</dt><dd>Um arquivo que você junta à mensagem, como um documento, um PDF ou uma planilha.</dd>
+  <dt>Anonimizar</dt><dd>Tirar ou trocar os dados que identificam uma pessoa ou empresa antes de compartilhar um texto.</dd>
+  <dt>Arquivo CSV</dt><dd>Uma tabela em texto simples em que um sinal separa as colunas. No Brasil, costuma ser o ponto e vírgula. As planilhas abrem esse tipo de arquivo.</dd>
+  <dt>Assistente de IA</dt><dd>Um site ou aplicativo em que você escreve mensagens e uma IA responde, como numa conversa.</dd>
+  <dt>Biblioteca de prompts</dt><dd>A sua coleção de prompts que funcionaram, prontos para usar de novo.</dd>
+  <dt>Célula</dt><dd>Um quadradinho da planilha, identificado pela coluna e pela linha, como D2.</dd>
+  <dt>Conferir</dt><dd>Checar uma informação numa fonte confiável, como o seu arquivo original ou um site oficial.</dd>
+  <dt>Contexto</dt><dd>As informações de fundo de que o assistente precisa: a situação, o público, os seus dados.</dd>
+  <dt>Conversa (chat)</dt><dd>Uma sequência de mensagens com o assistente. Ele lembra o que foi dito antes na mesma conversa, não em outras.</dd>
+  <dt>Dados fictícios</dt><dd>Dados inventados, usados para praticar. Todos os arquivos de prática deste guia são fictícios.</dd>
+  <dt>Fórmula</dt><dd>Uma instrução numa célula da planilha, que começa com “=” e calcula um resultado.</dd>
+  <dt>IA (inteligência artificial)</dt><dd>Aqui: um programa que aprendeu com uma quantidade enorme de textos e consegue escrever e reescrever textos.</dd>
+  <dt>Item de ação</dt><dd>Uma tarefa que alguém aceitou fazer, de preferência com responsável e prazo.</dd>
+  <dt>Limite de mensagens</dt><dd>Um teto que alguns serviços impõem ao número de mensagens que você pode mandar num período. Varia conforme o plano e muda com o tempo.</dd>
+  <dt>Modelo</dt><dd>Um prompt reutilizável, com lacunas entre [COLCHETES] para os detalhes que mudam.</dd>
+  <dt>Navegador</dt><dd>O programa que você usa para entrar em sites: Chrome, Edge, Safari, Firefox.</dd>
+  <dt>PDF</dt><dd>Um formato de arquivo que mantém o visual do documento. Um PDF “escaneado” é a imagem de um papel e é mais difícil de ler com precisão.</dd>
+  <dt>Prompt</dt><dd>A mensagem que você manda para o assistente: o seu pedido.</dd>
+  <dt>Prova</dt><dd>Na gráfica, um modelo que o cliente aprova antes de o trabalho ser impresso.</dd>
+  <dt>Rascunho</dt><dd>Uma primeira versão, que você vai conferir e editar antes de usar.</dd>
+  <dt>Resposta</dt><dd>O que o assistente devolve para você.</dd>
+  <dt>Trecho</dt><dd>Uma parte encurtada de um texto maior. Os exemplos de resposta deste guia são trechos.</dd>
+</dl>
+
+<!-- ================= APÊNDICE C ================= -->
+<chapter id="cc" num="C" kicker="Apêndice C" title="Quando algo dá errado" lead="Cinco problemas comuns e o que fazer em cada um."/>
+
+<h3 class="h-plain">A resposta para no meio</h3>
+<p>Respostas longas podem ser cortadas. Escreva <i>“Continue de onde você parou.”</i> Se isso acontecer com frequência, peça a resposta em partes: <i>“Me dê só as três primeiras seções.”</i></p>
+<h3>A resposta ficou genérica ou vaga</h3>
+<p>O assistente não teve contexto suficiente. Acrescente as cinco partes: para quem é, as suas informações, o que incluir, o que evitar e o formato. Ou responda: <i>“Ficou genérico demais. Use só as informações do arquivo anexado.”</i></p>
+<h3>Você chegou ao limite de mensagens</h3>
+<p>Alguns serviços limitam quantas mensagens você pode mandar num período, principalmente nos planos gratuitos. Normalmente o próprio serviço avisa quando você pode continuar. Enquanto isso, junte tudo num único prompt bem montado em vez de vários curtos, e comece uma conversa nova para cada tarefa nova (em alguns serviços, conversas muito longas gastam o limite mais rápido). Os limites mudam; veja as páginas de ajuda do serviço.</p>
+<h3>O arquivo não foi lido (ou foi lido só em parte)</h3>
+<ul class="dots">
+  <li>Veja o tipo do arquivo: texto, Word, PDF e CSV costumam funcionar. Outros tipos podem não funcionar.</li>
+  <li>Arquivos muito grandes podem ser recusados ou cortados. Tente um arquivo menor, ou cole só a parte de que precisa.</li>
+  <li>Um PDF escaneado (a foto de um papel) pode ser mal lido. Confira cada valor, ou digite você mesmo.</li>
+  <li>Peça: <i>“Antes de responder, me diga a primeira e a última linha do arquivo que você recebeu.”</i> Assim você vê se ele leu o arquivo inteiro.</li>
+</ul>
+<h3>A resposta tem algo inventado</h3>
+<ol class="num">
+  <li>Não use essa resposta.</li>
+  <li>Diga: <i>“A data que você deu não está no meu arquivo. Use só o arquivo anexado e escreva ‘não informado’ quando faltar alguma informação.”</i></li>
+  <li>Use o Prompt P20 para listar tudo o que precisa ser conferido.</li>
+  <li>Em trabalhos importantes, comece uma conversa nova com um prompt mais claro, incluindo as regras do P19.</li>
+</ol>
+
+<div class="dots-end">●●●</div>
+
+<!-- ================= LICENÇA ================= -->
+<div class="legal pb" id="legal">
+  <div class="run-set" data-run="Licença e contato"></div>
+  <h2 class="h-plain">Licença, reembolso, aviso legal e contato</h2>
+  <h3>Licença</h3>
+  <p>Este guia e os arquivos de <i>AI_at_Work_Pacote_PT-BR.zip</i> são licenciados para quem comprou, para uso pessoal e para uso interno na própria empresa do comprador. Não é permitido revender, redistribuir nem compartilhar o PDF ou os arquivos, inteiros ou em parte, o que inclui publicar na internet ou mandar para pessoas de fora da sua empresa. Os termos completos estão no arquivo <i>LICENCA.txt</i> do pacote.</p>
+  <p>Compra e acesso ao guia completo: <span class="ph">[LINK_KIWIFY_PAGO]</span>. Para indicar a versão gratuita a um colega, use: <span class="ph">[LINK_GRATUITO_PT]</span>.</p>
+  <h3>Reembolso em 7 dias</h3>
+  <p>Você pode desistir da compra em até 7 dias corridos a partir da data da compra e receber todo o valor de volta, sem precisar explicar o motivo. É o direito de arrependimento do Código de Defesa do Consumidor (art. 49) para compras feitas pela internet. Para pedir, escreva para greyworks.support@gmail.com com o e-mail usado na compra, ou faça o pedido pela própria plataforma de pagamento.</p>
+  <h3>Aviso legal</h3>
+  <p>Material educativo. Assistentes de IA podem produzir informações incorretas ou inventadas; revise sempre as respostas. Este guia não é orientação jurídica, tributária, contábil, financeira nem médica. Não há garantia.</p>
+  <p>Os exemplos de planilha, e-mail e planejamento servem para aprender. Confira fórmulas e números nos seus próprios arquivos antes de confiar neles. Sites, recursos, planos e limites dos serviços de IA mudam com frequência. Os nomes de produtos (Claude, ChatGPT, Gemini, Excel, Planilhas Google, WhatsApp) pertencem aos seus donos e aparecem aqui só para identificá-los. Este guia não é afiliado, patrocinado nem endossado pela Anthropic, pela OpenAI, pelo Google, pela Microsoft nem pela Meta.</p>
+  <h3>Arquivos de prática</h3>
+  <p>Todos os arquivos de prática são fictícios. Todas as pessoas, empresas, CNPJs, endereços, e-mails, telefones, notas fiscais e valores neles são inventados. Os endereços de e-mail usam o domínio reservado “example.com”, e os telefones usam o prefixo 0100, que não existe no Brasil.</p>
+  <h3>Como os prompts foram conferidos</h3>
+  <p>Cada prompt deste guia foi rodado no Claude com seus arquivos de prática, e a resposta foi comparada com uma lista de resultados esperados escrita antes. Os exemplos de resposta são trechos dessas respostas, encurtados onde aparece [...]. Isso não garante o mesmo resultado para você: as respostas de IA variam de uma vez para outra, e os serviços mudam.</p>
+  <h3>Contato</h3>
+  <p>Dúvidas, correções, pedidos de licença ou de reembolso: greyworks.support@gmail.com</p>
+  <p class="sign">AI at Work: O guia do dia a dia · Edição em português · Versão 1.0 · [AUTOR: nome do autor]</p>
+</div>
+
+</body>
+</html>
