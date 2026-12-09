@@ -109,6 +109,7 @@ ol.num > li::before { content: counter(n) "."; position: absolute; left: -17pt; 
 .toc td.pg { text-align: right; width: 30pt; font-weight: 700; color: var(--primary); }
 .toc td.pg a::after, a.pgref::after { content: target-counter(attr(href), page); }
 a.pgref { font-weight: 700; color: var(--primary); }
+a.url { color: var(--primary); font-weight: 600; text-decoration: underline; text-decoration-thickness: 0.6pt; overflow-wrap: anywhere; }
 .toc tr.sub td { font-weight: 400; font-size: 9pt; border-bottom: none; padding: 5pt 0; }
 .toc tr.sub td.t { padding-left: 26pt; }
 .toc tr.part td { border-bottom: none; padding: 16pt 0 4pt; font: 700 7.5pt "Inter"; letter-spacing: 0.12em; color: var(--accent-text); text-transform: uppercase; }

@@ -27,4 +27,4 @@ Os prompts dos .txt são extraídos do HTML no build, então o texto do livro e 
 
 ## Antes de publicar
 
-Substituir os marcadores em destaque amarelo: `[LINK_KIWIFY_PAGO]`, `[LINK_GRATUITO_PT]`, `[PREÇO]` e `[AUTOR: nome do autor]`.
+Links de venda (Payhip), preço e autor já estão preenchidos em `src/guia-gratuito.html` e `src/guia-completo.html`.

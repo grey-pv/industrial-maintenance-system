@@ -116,10 +116,11 @@ report("Fontes (só Inter, Source Serif, JetBrains Mono)", hits)
 hits = []
 for pdf in pdfs:
     t = subprocess.run(["pdftotext", str(pdf), "-"], capture_output=True, text=True).stdout
-    for pat in [r"US\$", r"(?<!R)\$\s?\d", r"[Pp]ayhip", r"\bEUA\b", r"Estados Unidos", r"\bUSD\b", r"\[AUTHOR"]:
+    for pat in [r"US\$", r"(?<!R)\$\s?\d", r"\bEUA\b", r"Estados Unidos", r"\bUSD\b", r"\[AUTHOR", r"\[AUTOR", r"\[LINK_", r"\[PREÇO"]:
         for m in re.finditer(pat, t):
             hits.append(f"{pdf.name}: {t[max(0, m.start()-30):m.end()+30]!r}")
-    need = ["[LINK_KIWIFY_PAGO]", "[LINK_GRATUITO_PT]", "greyworks.support@gmail.com"]
+    need = ["payhip.com/b/X6Ilb", "payhip.com/b/5wAPr", "greyworks.support@gmail.com", "Paulo Gonçalves"]
+    if "Gratuito" in pdf.name: need.append("R$ 15")
     if "Gratuito" in pdf.name:
         need.append("7 dias")
     else:
@@ -127,6 +128,6 @@ for pdf in pdfs:
     for n in need:
         if n not in t.replace("\n", " "):
             hits.append(f"{pdf.name}: falta {n}")
-report("Informações comerciais (sem dólar/Payhip; placeholders, suporte, reembolso)", hits)
+report("Informações comerciais (sem dólar; links, autor, suporte, reembolso)", hits)
 
 print(f"\nTOTAL de ocorrências: {problems}")
